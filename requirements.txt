@@ -1,0 +1,11 @@
+# Cognitive metrics / revision-group analysis
+spacy>=3.7
+torch>=2.0
+transformers>=4.36
+matplotlib>=3.7
+
+# Also used by filter_article.py / filter_similarity.py
+nltk>=3.8
+
+# After install:
+#   python -m spacy download en_core_web_sm
