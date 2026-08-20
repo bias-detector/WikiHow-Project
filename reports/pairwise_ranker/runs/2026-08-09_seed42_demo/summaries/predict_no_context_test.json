@@ -1,0 +1,8 @@
+{
+  "mode": "no_context",
+  "split": "test",
+  "n": 20371,
+  "correct": 12327,
+  "accuracy": 0.6051249325020863,
+  "path": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42_demo/predictions/no_context_test.jsonl"
+}

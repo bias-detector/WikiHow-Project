@@ -1,0 +1,44 @@
+{
+  "task": "identify_revised",
+  "n_total": 500,
+  "n_scored": 500,
+  "n_errors": 0,
+  "n_correct": 257,
+  "accuracy": 0.514,
+  "chance": 0.5,
+  "by_depth": {
+    "1": {
+      "n": 200,
+      "correct": 106,
+      "accuracy": 0.53,
+      "chance": 0.5
+    },
+    "2": {
+      "n": 120,
+      "correct": 62,
+      "accuracy": 0.5166666666666667,
+      "chance": 0.5
+    },
+    "3": {
+      "n": 80,
+      "correct": 38,
+      "accuracy": 0.475,
+      "chance": 0.5
+    },
+    "4": {
+      "n": 50,
+      "correct": 21,
+      "accuracy": 0.42,
+      "chance": 0.5
+    },
+    "5+": {
+      "n": 50,
+      "correct": 30,
+      "accuracy": 0.6,
+      "chance": 0.5
+    }
+  },
+  "model": "llama3.2:1b",
+  "run_id": "2026-08-08_n500_seed42",
+  "seed": 42
+}

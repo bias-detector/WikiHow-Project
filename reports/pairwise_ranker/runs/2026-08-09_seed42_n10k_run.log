@@ -1,0 +1,4 @@
+=== build dataset ===
+=== train no_context ===
+[no_context] device=mps
+[no_context] using 5000/21722 dev pairs for early stop

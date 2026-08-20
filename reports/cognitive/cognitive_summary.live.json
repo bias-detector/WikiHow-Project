@@ -1,0 +1,95 @@
+{
+  "status": "steps_complete",
+  "pairs_done": 209943,
+  "pairs_total": 209943,
+  "steps": {
+    "pairs_analyzed": 209943,
+    "articles_represented": 7571,
+    "headline": "Edits have mixed effects on cognitive load.",
+    "overall_cognitive_load_verdict": "mixed",
+    "cognitive_load_counts": {
+      "increased": 67295,
+      "reduced": 61723,
+      "mixed": 78428,
+      "unchanged": 2497
+    },
+    "pct_increased_load": 0.321,
+    "pct_reduced_load": 0.294,
+    "pct_mixed_load": 0.374,
+    "pct_unchanged_load": 0.012,
+    "mean_dep_len_base": 2.818,
+    "mean_dep_len_revised": 2.854,
+    "mean_delta_dep_len": 0.036,
+    "mean_surprisal_base": 4.425,
+    "mean_surprisal_revised": 4.483,
+    "mean_delta_surprisal": 0.058,
+    "pct_dep_len_increased": 0.433,
+    "pct_dep_len_decreased": 0.364,
+    "pct_surprisal_increased": 0.479,
+    "pct_surprisal_decreased": 0.479,
+    "by_edit_type": {
+      "fluency": {
+        "count": 70395,
+        "pct_increased_load": 0.307,
+        "pct_reduced_load": 0.407,
+        "pct_mixed_load": 0.259,
+        "mean_delta_dep_len": 0.012,
+        "mean_delta_surprisal": -0.061
+      },
+      "deletion": {
+        "count": 45623,
+        "pct_increased_load": 0.376,
+        "pct_reduced_load": 0.201,
+        "pct_mixed_load": 0.422,
+        "mean_delta_dep_len": -0.072,
+        "mean_delta_surprisal": 0.563
+      },
+      "modification": {
+        "count": 25198,
+        "pct_increased_load": 0.294,
+        "pct_reduced_load": 0.282,
+        "pct_mixed_load": 0.417,
+        "mean_delta_dep_len": 0.013,
+        "mean_delta_surprisal": -0.007
+      },
+      "extension": {
+        "count": 56108,
+        "pct_increased_load": 0.295,
+        "pct_reduced_load": 0.225,
+        "pct_mixed_load": 0.478,
+        "mean_delta_dep_len": 0.175,
+        "mean_delta_surprisal": -0.163
+      },
+      "paraphrase": {
+        "count": 12619,
+        "pct_increased_load": 0.362,
+        "pct_reduced_load": 0.334,
+        "pct_mixed_load": 0.285,
+        "mean_delta_dep_len": -0.004,
+        "mean_delta_surprisal": 0.004
+      }
+    },
+    "edit_type_counts": {
+      "fluency": 70395,
+      "deletion": 45623,
+      "modification": 25198,
+      "extension": 56108,
+      "paraphrase": 12619
+    },
+    "mean_token_delta": 1.753,
+    "how_to_read": {
+      "dependency_length": "Higher values mean more syntactic complexity (more cognitive effort to parse).",
+      "surprisal": "Higher values mean less predictable wording (more cognitive effort to process).",
+      "cognitive_load_increased": "Dependency length and/or surprisal went up after the edit.",
+      "cognitive_load_reduced": "Dependency length and/or surprisal went down after the edit."
+    }
+  },
+  "headline": "Edits have mixed effects on cognitive load.",
+  "pairs_analyzed": 209943,
+  "overall_cognitive_load_verdict": "mixed",
+  "pct_increased_load": 0.321,
+  "pct_reduced_load": 0.294,
+  "pct_mixed_load": 0.374,
+  "mean_delta_dep_len": 0.036,
+  "mean_delta_surprisal": 0.058
+}

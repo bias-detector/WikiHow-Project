@@ -1,0 +1,47 @@
+{
+  "funnel": {
+    "flatten_article": {
+      "articles": 7955,
+      "sentence_pairs": 1200002
+    },
+    "filtered_article": {
+      "articles": 7861,
+      "sentence_pairs": 1075372,
+      "retention_pairs_vs_flatten": 0.896,
+      "retention_articles_vs_flatten": 0.988
+    },
+    "revision_groups": {
+      "articles": 7607,
+      "groups": 283489,
+      "sentence_pairs": 350749,
+      "retention_pairs_vs_filtered": 0.326
+    },
+    "revision_groups_similar": {
+      "articles": 7261,
+      "groups": 103148,
+      "sentence_pairs": 111191,
+      "retention_pairs_vs_groups": 0.317,
+      "retention_pairs_vs_flatten": 0.093
+    },
+    "cognitive_analysis": {
+      "articles": 7261,
+      "groups": 103148,
+      "sentence_pairs": 111191
+    }
+  },
+  "edit_types": {
+    "extension": 43664,
+    "deletion": 26936,
+    "paraphrase": 7336,
+    "modification": 13385,
+    "fluency": 19870
+  },
+  "cognitive_load": {
+    "reduced": 30829,
+    "mixed": 46252,
+    "increased": 33638,
+    "unchanged": 472
+  },
+  "mean_token_delta": 2.523,
+  "mean_similarity_ratio": 0.804
+}

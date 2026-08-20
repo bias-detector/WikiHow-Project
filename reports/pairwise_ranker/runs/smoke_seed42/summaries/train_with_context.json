@@ -1,0 +1,52 @@
+{
+  "mode": "with_context",
+  "device": "mps",
+  "vocab_size": 3221,
+  "n_train": 500,
+  "n_dev": 500,
+  "best_dev_accuracy": 0.546,
+  "final_dev": {
+    "accuracy": 0.546,
+    "correct": 273,
+    "n": 500,
+    "loss": 0.9123144178390503,
+    "by_depth": {
+      "1": {
+        "correct": 239,
+        "n": 434,
+        "accuracy": 0.5506912442396313
+      },
+      "2": {
+        "correct": 30,
+        "n": 56,
+        "accuracy": 0.5357142857142857
+      },
+      "3": {
+        "correct": 1,
+        "n": 6,
+        "accuracy": 0.16666666666666666
+      },
+      "4": {
+        "correct": 3,
+        "n": 4,
+        "accuracy": 0.75
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9672872815132141,
+      "dev_accuracy": 0.546,
+      "dev_loss": 0.9123144178390503
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8401132807731628,
+      "dev_accuracy": 0.532,
+      "dev_loss": 0.9400110006332397
+    }
+  ],
+  "seconds": 34.31786298751831,
+  "checkpoint": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/smoke_seed42/checkpoints/with_context.pt"
+}

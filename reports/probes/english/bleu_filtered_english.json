@@ -1,0 +1,330 @@
+{
+  "threshold": 0.25,
+  "pairs_total": 224145,
+  "pairs_fail": 2858,
+  "pairs_fail_pct": 1.28,
+  "articles_with_fail": 968,
+  "articles_empty_if_filtered": 5,
+  "fail_samples": [
+    {
+      "article": "00s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.333,
+      "base": "6\": \"https://www.wikihow.com/Guess-the- Movie-with-Emojis \"",
+      "revised": "6\": \"https://www.wikihow.com/Guess-the- Singer \""
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "1 tbsp – 1-1/2 tsp",
+      "revised": "Half of 1 tbsp = 1-1/2 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "1 tsp – 1/2 tsp",
+      "revised": "Half of 1 tsp = 1/2 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "1/2 tsp – 1/4 tsp",
+      "revised": "Half of 1/2 tsp = 1/4 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "1/4 tsp – 1/8 tsp",
+      "revised": "Half of 1/4 tsp = 1/8 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.25,
+      "base": "1 tbsp – 1 tsp",
+      "revised": "One-third of 1 tbsp = 1 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.25,
+      "base": "1 tsp – 1/ 4 tsp",
+      "revised": "One-third of 1 tsp = 1/ 3 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.25,
+      "base": "1/2 tsp – 1/8 tsp",
+      "revised": "One-third of 1/2 tsp = 1/8 tsp"
+    },
+    {
+      "article": "1-3-Cup-1-2",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1 1/2 cups = 375 mL",
+      "revised": "1 ½ cups = 375 mL"
+    },
+    {
+      "article": "108-Mean",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.333,
+      "base": "108 Meanings & Interpretations",
+      "revised": "108 Spiritual Meanings & Interpretations"
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.5,
+      "base": "incorrect_message\": \"\"",
+      "revised": "incorrect_message\": \" Nope! \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Listen-to-Music \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/Figure-Out-a-Song%27s-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "min_score\": \"\"",
+      "revised": "min_score\": \" 15 \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Listen-to-Music \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/Figure-Out-a-Song%27s-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "min_score\": \"\"",
+      "revised": "min_score\": \" 11 \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Listen-to-Music \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/Figure-Out-a-Song%27s-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "min_score\": \"\"",
+      "revised": "min_score\": \" 6 \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Listen-to-Music \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/Figure-Out-a-Song%27s-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "min_score\": \"\"",
+      "revised": "min_score\": \" 0 \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Million-Dollar-Baby-Tommy-Richman-Lyrics-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/Espresso-Sabrina-Carpenter-Lyrics-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "3\": \"\"",
+      "revised": "3\": \" https://www.wikihow.com/Not-Like-US-Lyrics-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "4\": \"\"",
+      "revised": "4\": \" https://www.wikihow.com/Mr-Brightside-Lyrics-Meaning \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "1\": \"\"",
+      "revised": "1\": \" https://www.wikihow.com/Guess-the-Song \""
+    },
+    {
+      "article": "90s-Music-Quiz",
+      "min_ratio": 0.0,
+      "base_ratio": 0.0,
+      "revised_ratio": 0.0,
+      "base": "2\": \"\"",
+      "revised": "2\": \" https://www.wikihow.com/What-Song-Are-You \""
+    }
+  ]
+}

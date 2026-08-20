@@ -1,0 +1,75 @@
+{
+  "mode": "no_context",
+  "device": "mps",
+  "vocab_size": 35273,
+  "n_train": 40000,
+  "n_dev": 5000,
+  "best_dev_accuracy": 0.63,
+  "final_dev": {
+    "accuracy": 0.63,
+    "correct": 3150,
+    "n": 5000,
+    "loss": 0.8154695909500123,
+    "by_depth": {
+      "1": {
+        "correct": 2642,
+        "n": 4114,
+        "accuracy": 0.6421973748176957
+      },
+      "2": {
+        "correct": 417,
+        "n": 724,
+        "accuracy": 0.5759668508287292
+      },
+      "3": {
+        "correct": 79,
+        "n": 141,
+        "accuracy": 0.5602836879432624
+      },
+      "4": {
+        "correct": 9,
+        "n": 16,
+        "accuracy": 0.5625
+      },
+      "5+": {
+        "correct": 3,
+        "n": 5,
+        "accuracy": 0.6
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8541094261169434,
+      "dev_accuracy": 0.6118,
+      "dev_loss": 0.8069351509094238
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7960466809272766,
+      "dev_accuracy": 0.6236,
+      "dev_loss": 0.7936649250030517
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7561272254943847,
+      "dev_accuracy": 0.6282,
+      "dev_loss": 0.7917982942581177
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7124539011955261,
+      "dev_accuracy": 0.63,
+      "dev_loss": 0.8154695909500123
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6599146203517914,
+      "dev_accuracy": 0.6296,
+      "dev_loss": 0.8086863939285278
+    }
+  ],
+  "seconds": 452.5434000492096,
+  "checkpoint": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42/checkpoints/no_context.pt"
+}

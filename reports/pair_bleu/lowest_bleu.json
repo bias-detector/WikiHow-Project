@@ -1,0 +1,1605 @@
+{
+  "count": 200,
+  "pairs": [
+    {
+      "article_title": "00s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131754",
+      "old_id": "33131697",
+      "base": "Intro text",
+      "revised": "Do you consider yourself a 2000’s music expert? Can you belt out songs by artists like Britney Spears, Outkast, and Green Day word for word? If so, now’s your chance to show off your skills!"
+    },
+    {
+      "article_title": "00s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131754",
+      "old_id": "33131697",
+      "base": "Extra Content Section",
+      "revised": "Fun Facts About 2000s Music"
+    },
+    {
+      "article_title": "00s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131754",
+      "old_id": "33131697",
+      "base": "url1",
+      "revised": "https://www.billboard.com/media/lists/best-songs-of-2000-top-100-9339652"
+    },
+    {
+      "article_title": "00s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131754",
+      "old_id": "33131697",
+      "base": "url2",
+      "revised": "https://www.iheart.com/playlist/2000s-hits-312064750-2pXGNQthwytkRZGhpEmKgH"
+    },
+    {
+      "article_title": "1-3-Cup-1-2",
+      "bleu": 0,
+      "diff_id": "32440865",
+      "old_id": "32431937",
+      "base": "1 cup – 1/3 cup",
+      "revised": "How to Divide Recipes into Thirds"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Card me",
+      "revised": "21st Birthday Captions"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Making pour decisions",
+      "revised": "Card me"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Drinks on me",
+      "revised": "Making pour decisions"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "21 wishes",
+      "revised": "Twinkle, twinkle little star… Point me to the nearest bar. {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Rip fake I.D.",
+      "revised": "21 wishes"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Let the birthday celebrations be gin.",
+      "revised": "Rip fake I.D. {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "I’m 21 and hot, so buy me a shot.",
+      "revised": "Let the birthday celebrations be gin."
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Season 21, Episode 1",
+      "revised": "I’m 21 and hot, so buy me a shot."
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Want to see my I.D.?",
+      "revised": "Season 21, Episode 1"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "A historic day #21",
+      "revised": "Want to see my I.D.?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "It’s 🥂🍻🍷🍺🍾🥃🍸🍹🍶 time",
+      "revised": "A historic day #21"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "National me day",
+      "revised": "It’s 🥂🍻🍷🍺🍾🥃🍸🍹🍶 time"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "On cloud wine",
+      "revised": "National me day"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Twenty-fun",
+      "revised": "On cloud wine"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Who’s buying me a drink?",
+      "revised": "Twenty-fun"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "21 reasons to act up tonight",
+      "revised": "Who’s buying me a drink?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "First sip of alcohol, kinda nervous",
+      "revised": "21 reasons to act up tonight"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "I heard 21 should be fun",
+      "revised": "Now watch me sip"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Venmo: _____ if you wanna buy me a drink",
+      "revised": "What should we add to the birthday checklist?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "My day, my way. #21",
+      "revised": "Venmo: _____ if you wanna buy me a drink😉 {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Hit me with your best shot",
+      "revised": "My day, my way. #21 {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Busy making wishes",
+      "revised": "Hit me with your best shot"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Mom, can I have some of your wine now?",
+      "revised": "Busy making wishes"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "A shot a day keeps the doctor away",
+      "revised": "Mom, can I have some of your wine now?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Cheers and beers to 21 years",
+      "revised": "How do I tell the bouncers I haven’t been 24 this entire time?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Hello, 21.",
+      "revised": "Cheers and beers to 21 years"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "2NE1",
+      "revised": "Hello, 21."
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Sip, sip, hooray!",
+      "revised": "2NE1"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "So this is 21.",
+      "revised": "Sip, sip, hooray!"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Birthday behavior",
+      "revised": "21 so they better run"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Entering my party girl era",
+      "revised": "Birthday behavior"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Next round’s on me",
+      "revised": "Entering my party girl era"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Everyone’s favorite day of the year",
+      "revised": "Next round’s on me"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Having a pitcher-perfect birthday",
+      "revised": "Everyone’s favorite day of the year"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Blackjack",
+      "revised": "Having a pitcher-perfect birthday"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "I can think of 21 reasons to party tonight",
+      "revised": "Blackjack"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Hey Google, where’s the nearest bar?",
+      "revised": "I can think of 21 reasons to party tonight"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Wild child #21",
+      "revised": "Hey Google, where’s the nearest bar?"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Staying 21 until further notice",
+      "revised": "Wild child #21"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "I’m shawty, and it’s my birthday",
+      "revised": "Staying 21 until further notice"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Level up",
+      "revised": "I’m shawty, and it’s my birthday"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Aging and raging.",
+      "revised": "Level 21: Unlocked🔓 {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "It’s giving 21",
+      "revised": "Growing and glowing."
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "TWENTY ONE",
+      "revised": "Category: 21"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "21 years around the sun",
+      "revised": "TWENTY ONE"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "Get crazy, get loud. Let’s party, get loud.” –LMFAO, “Get Crazy",
+      "revised": "Turned my birthday into a lifestyle.” –Drake, “Pop Style” {endbold"
+    },
+    {
+      "article_title": "21st-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "31384459",
+      "old_id": "31380251",
+      "base": "21, can you do sum for me?” –Drake & 21 Savage, “Rich Flex",
+      "revised": "Come on, Barbie, let’s go party.” –Aqua, “Barbie Girl” {endbold"
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33128222",
+      "old_id": "33126488",
+      "base": "Only thing mid about me is my age.",
+      "revised": "Funny caption: Let the quarter-life crisis commence!"
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33128222",
+      "old_id": "33126488",
+      "base": "Let the quarter - life crisis commence !",
+      "revised": "Sassy caption: Only thing mid about me is my age."
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33128222",
+      "old_id": "33126488",
+      "base": "Officially too old to date Leonardo DiCaprio.",
+      "revised": "Unique caption: she’s ᯓ★ thrilling ᯓ★ thriving ᯓ★ and twenty - five !"
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33128222",
+      "old_id": "33126488",
+      "base": "Who says we have to grow up?” —Walt Disney",
+      "revised": "Song lyrics: “25, sittin’ on 25 mil.” —Drake, “The Motto"
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33128222",
+      "old_id": "33126488",
+      "base": "she’s ᯓ★ thrilling ᯓ★ thriving ᯓ★ and twenty-five !",
+      "revised": "Famous quotes: “Who says we have to grow up?” —Walt Disney"
+    },
+    {
+      "article_title": "25th-Birthday-Captions",
+      "bleu": 0,
+      "diff_id": "33125824",
+      "old_id": "33125821",
+      "base": "How to Create the Perfect 25th Birthday Caption",
+      "revised": "Frequently Asked Questions"
+    },
+    {
+      "article_title": "90-Degree-Park-Large-SUVs",
+      "bleu": 0,
+      "diff_id": "26248403",
+      "old_id": "26208494",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "90-Degree-Park-Large-SUVs",
+      "bleu": 0,
+      "diff_id": "19741710",
+      "old_id": "19303217",
+      "base": "Going Backwards",
+      "revised": "Backing Into a Parking Space"
+    },
+    {
+      "article_title": "90-Degree-Park-Large-SUVs",
+      "bleu": 0,
+      "diff_id": "19741710",
+      "old_id": "19303217",
+      "base": "Going Forwards",
+      "revised": "If your surroundings are still clear, begin to inch your SUV backwards slowly while turning the wheel fully towards the direction of the space . Turn the wheel fully to the right if the space is on your right; turn the wheel fully to the left if the space is on your left ."
+    },
+    {
+      "article_title": "90-Degree-Park-Large-SUVs",
+      "bleu": 0,
+      "diff_id": "19741710",
+      "old_id": "19303217",
+      "base": "Check your mirrors and blind spots when backing to avoid cars and people.",
+      "revised": "Always go slowly."
+    },
+    {
+      "article_title": "90s-Bands",
+      "bleu": 0,
+      "diff_id": "33752287",
+      "old_id": "33712242",
+      "base": "Biggest hits: “Smells Like Teen Spirit,” “Come As You Are,” “Lithium.",
+      "revised": "Music teacher Sean Campbell says their sound was “melancholy,” “unique,” and “heavy,” with “pretty verses” overlaid by “distorted sounds."
+    },
+    {
+      "article_title": "90s-Bands",
+      "bleu": 0,
+      "diff_id": "33752287",
+      "old_id": "33712242",
+      "base": "Years active: 1987 – 1994.",
+      "revised": "Biggest hits: “Smells Like Teen Spirit,” “Come As You Are,” “Lithium."
+    },
+    {
+      "article_title": "90s-Bands",
+      "bleu": 0,
+      "diff_id": "33752287",
+      "old_id": "33712242",
+      "base": "Notable awards: Grammy Lifetime Achievement Award (2023), MTV Video Music Award for Best New Artist (1992), American Music Award for Favorite Heavy Metal/Hard Rock Artist (1995).",
+      "revised": "Years active: 1987 – 1994."
+    },
+    {
+      "article_title": "90s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131798",
+      "old_id": "33131780",
+      "base": "Intro text",
+      "revised": "We know you love ’90s music—who doesn’t? But how well do you know some of the most classic ’90s hits?"
+    },
+    {
+      "article_title": "90s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131798",
+      "old_id": "33131780",
+      "base": "Extra Content Section",
+      "revised": "Top Hitmakers of the 1990s"
+    },
+    {
+      "article_title": "90s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131798",
+      "old_id": "33131780",
+      "base": "url1",
+      "revised": "https://www.billboard.com/lists/billboard-top-artist-year-each-year/1991-mariah-carey"
+    },
+    {
+      "article_title": "90s-Music-Quiz",
+      "bleu": 0,
+      "diff_id": "33131798",
+      "old_id": "33131780",
+      "base": "url2",
+      "revised": "https://www.rollingstone.com/music/music-lists/50-best-songs-of-the-nineties-252530"
+    },
+    {
+      "article_title": "999-999-9999",
+      "bleu": 0,
+      "diff_id": "34174623",
+      "old_id": "34007283",
+      "base": "Things You Should Know",
+      "revised": "The phone number 999-999-9999 may appear in your phone bill when your phone carrier cannot identify the number the caller is calling from . This may be because they blocked their number from Caller ID , there is a problem with the phone service, or they are using a non - ten - digit number ."
+    },
+    {
+      "article_title": "999-999-9999",
+      "bleu": 0,
+      "diff_id": "34174623",
+      "old_id": "34007283",
+      "base": "Tips",
+      "revised": "Can I identify the actual number?"
+    },
+    {
+      "article_title": "999-999-9999",
+      "bleu": 0,
+      "diff_id": "32138608",
+      "old_id": "32136380",
+      "base": "Never interact with texts or calls from people you don't know or trust .",
+      "revised": "A 999-999-9999 record on your bill doesn't mean anything bad has happened to your account."
+    },
+    {
+      "article_title": "Accent-Trees-With-Outdoor-Lighting",
+      "bleu": 0,
+      "diff_id": "26248418",
+      "old_id": "25355582",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Accept-Being-Disliked",
+      "bleu": 0,
+      "diff_id": "26248428",
+      "old_id": "25748261",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Accept-Being-Disliked",
+      "bleu": 0,
+      "diff_id": "19483573",
+      "old_id": "18040802",
+      "base": "It takes time to make friends, don ' t give up.",
+      "revised": "Warnings"
+    },
+    {
+      "article_title": "Accept-That-You%27re-Getting-Older",
+      "bleu": 0,
+      "diff_id": "26248476",
+      "old_id": "25628528",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "26248627",
+      "old_id": "26036928",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "17716219",
+      "old_id": "17142701",
+      "base": "Stay hydrated. It helps prevent wrinkles.",
+      "revised": "Continue to set goals for your life and then work to achieve them. Being 30 doesn't mean you should stop growing or learning ."
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "1966207",
+      "old_id": "1962691",
+      "base": "Life really does get better after 30 - you get much better stuff!!!",
+      "revised": "Stay hydrated. It helps prevent wrinkles."
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "175040",
+      "old_id": "146588",
+      "base": "Wear sunscreen every day. The key to that youthful glow is youthful looking skin.",
+      "revised": "Watch your weight."
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "175040",
+      "old_id": "146588",
+      "base": "Watch your weight.",
+      "revised": "Stay hydrated. It helps prevent wrinkles."
+    },
+    {
+      "article_title": "Accept-the-30-Year-Old-Milestone",
+      "bleu": 0,
+      "diff_id": "175040",
+      "old_id": "146588",
+      "base": "Stay hydrated. It helps prevent wrinkles.",
+      "revised": "Continue to set goals for your life and then work to achieve them. Being 30 doesn't mean you should stop growing."
+    },
+    {
+      "article_title": "Access-Admin-Commands-in-ARK",
+      "bleu": 0,
+      "diff_id": "29282998",
+      "old_id": "29282492",
+      "base": "Tips",
+      "revised": "There are so many cheat codes you can use, so if you want to see a comprehensive list, you can see them here. However, many of the most popular codes include"
+    },
+    {
+      "article_title": "Access-Admin-Commands-in-ARK",
+      "bleu": 0,
+      "diff_id": "29282998",
+      "old_id": "29282492",
+      "base": "There are so many cheat codes you can use, so you want to see a comprehensive list, you can see them here. However, many of the most popular codes include",
+      "revised": "admincheat addexperience 0"
+    },
+    {
+      "article_title": "Access-News-Articles-for-Free",
+      "bleu": 0,
+      "diff_id": "31297861",
+      "old_id": "31297845",
+      "base": "poop dogg lmao 100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAV100 # GOONWAVAA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100",
+      "revised": "Are you trying to read a news article that requires a subscription? Even if you do support great journalism, it can be pricey to subscribe to every publication you want to read. If you're not ready to commit to a subscription, there are several ways to access any news article for free—even if it's behind a paywall. This wikiHow article will teach you 12 easy tricks for reading any news articles online without a subscription."
+    },
+    {
+      "article_title": "Access-News-Articles-for-Free",
+      "bleu": 0,
+      "diff_id": "31297843",
+      "old_id": "31297004",
+      "base": "Are you trying to read a news article that requires a subscription? Even if you do support great journalism, it can be pricey to subscribe to every publication you want to read. If you're not ready to commit to a subscription, there are several ways to access any news article for free—even if it's behind a paywall. This wikiHow article will teach you 12 easy tricks for reading any news articles online without a subscription.",
+      "revised": "poop dogg lmao 100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 # GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100 #GOONWAVA100"
+    },
+    {
+      "article_title": "Access-Nvidia-Overlay",
+      "bleu": 0,
+      "diff_id": "33899003",
+      "old_id": "33365530",
+      "base": "How to Broadcast Your Gameplay",
+      "revised": "Accessing the NVIDIA Overlay"
+    },
+    {
+      "article_title": "Access-Nvidia-Overlay",
+      "bleu": 0,
+      "diff_id": "33899003",
+      "old_id": "33365530",
+      "base": "You can download GeForce Experience from https://www.nvidia.com/en- us / geforce / geforce - experience/download /.",
+      "revised": "If the overlay won't open, jump ahead to learn how to fix it."
+    },
+    {
+      "article_title": "Access-Nvidia-Overlay",
+      "bleu": 0,
+      "diff_id": "33899003",
+      "old_id": "33365530",
+      "base": "Tips",
+      "revised": "Press Alt + Z again to close the overlay. Once you're done with the overlay, press the same hotkey to close it. Alternatively, you can press Esc to close the overlay quickly and easily."
+    },
+    {
+      "article_title": "Access-Nvidia-Overlay",
+      "bleu": 0,
+      "diff_id": "33899003",
+      "old_id": "33365530",
+      "base": "If you aren ' t sure if your computer can run Shadowplay or NVIDIA Share, launch GeForce Experience then click the My Rig tab and check the Shadowplay or NVIDIA Share tab .",
+      "revised": "Fixing an Overlay That Won't Open"
+    },
+    {
+      "article_title": "Access-Shared-Folders-on-a-Network",
+      "bleu": 0,
+      "diff_id": "32799348",
+      "old_id": "30807892",
+      "base": "Skip this step if your PC is wired to the computer which is sharing the folder(s) via an Ethernet cable.",
+      "revised": "with Windows 10"
+    },
+    {
+      "article_title": "Access-Shared-Folders-on-a-Network",
+      "bleu": 0,
+      "diff_id": "32799348",
+      "old_id": "30807892",
+      "base": "Click Save changes . It's at the bottom of the window. Doing so saves your settings .",
+      "revised": "with Windows 11"
+    },
+    {
+      "article_title": "Access-Shared-Folders-on-a-Network",
+      "bleu": 0,
+      "diff_id": "32799348",
+      "old_id": "30807892",
+      "base": "Skip this step if your Mac is wired to the computer which is sharing the folder(s) via an Ethernet cable.",
+      "revised": "with macOS Ventura and newer"
+    },
+    {
+      "article_title": "Access-Shared-Folders-on-a-Network",
+      "bleu": 0,
+      "diff_id": "25430169",
+      "old_id": "25044575",
+      "base": "Access Homegroup Computers, Shared Folders and Libraries in Windows 7",
+      "revised": "On Mac"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Explore the parts of the internet Google can’t see Curious about what happens on the Deep Web? The Deep Web refers to web data you can't find using a search engine like Google. Unlike the Dark Web, the hidden corner of the internet often used to conduct illicit or anonymous activity, anyone can get to the Deep Web safely using a regular browser. We'll show you how to find information on the Deep Web and safely dip your toes into the Dark Web.",
+      "revised": "w z w"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Accessing the Deep Web: Quick Info",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "You can't use Google to access the Deep Web—you'll need to go directly to websites and archives to find non-indexed files, or try a Deep Web search engine. Unlike the Dark Web, which requires a special web browser called Tor, you can use any browser to get to the Deep Web.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Steps",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Deep Web Search Engines",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Many websites have search engines built into them, which allow you to find information on the site that isn't indexed by Google or Bing. The information you find on a website's internal search engine is part of the Deep Web. Millions of websites have their own search engines, but here are a few that you may find interesting",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Biznar searches over 100 different search engines at once and removes the duplicates, ensuring you'll find deep web content you wouldn't on Google.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "IntelligenceX is a massive search engine that allows you to search document sharing platforms, whois data, data leaks, domains, Bitcoin addresses, and even the dark web.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Think Tank Search is a one-stop search engine meant for finding public policy research and analysis from governments, universities, advocacy groups, NGOs, and other partisan and non-partisan think tanks.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Napalm FTP indexer lets you search for files on thousands of public FTP servers at once.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Search Engine Colossus isn't a search engine, but a list of smaller global search engines and indexes that contain links to millions of sites and documents you won't find on Google.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Facebook's search tool is even a Deep Web search engine—you can find many users, groups, and Pages that aren't indexed by mainstream search engines.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Find archived websites that no longer exist. The Internet Archive's Wayback Machine is an amazing Deep Web tool that lets you view websites that no longer exist and older versions of websites that exist now.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "For example, if you search for Facebook.com, you can see what Facebook's homepage looked like in 2006.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Not all websites are archived by the Wayback Machine—some webmasters prefer their sites not to be indexed and can opt out.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Deep Web Access via Academic Databases and Archives",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Academic databases and archives are some of the most interesting parts of the Deep Web. There are plenty of great databases that contain peer-reviewed and other academic data that isn't completely searchable in Google or Bing, including",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "PubMed indexes articles about biomedical topics. Google indexes some of what is on PubMed, but you can browse and search the website for difficult-to-find articles.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "DOAJ offers a one-stop option to search over 20,000 journals for free open-access articles.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Project Muse lets you read peer-reviewed academic journal articles and e-books about the humanities.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Library of Congress's Digital Collections is home to hundreds of manuscripts, photos, videos, articles, and other historical information you won't find in Google.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "National Archives Catalog search lets you search multiple archives, including documents uploaded by citizen archivists.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Most regional libraries have extensive websites available for members. As a library card holder, you can search dozens to hundreds of databases you won't find anywhere online. This includes genealogical information, local news archives, public directories, oral histories, and much more.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Other Deep Web Tools",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Use Deep Web tools to look up information. As you can see, anything behind a paywall, username and password, or CAPTCHA is technically the Deep Web. You might not realize that many online tools that show live content are also on the Deep Web. Some examples",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The FAA's Air Traffic Control System Command Center lets you view live flight delays across the United States.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Melissa lets you look up and verify the names and addresses of people across the globe.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The United States Department of Transportation is home to a great lookup tool that lets you find documented safety issues and recalls by vehicle—enter your VIN to find out if your car is safe.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The United States Congress website has a searchable index of bills, laws, and congressional records.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Access to Archival Databases offers records that identify specific people and organizations, making it great for genealogy and social research.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The United States Copyright Office lets you search for copyright information.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Project Gutenberg is home to over 60,000 free eBooks you can read on your eReader, computer, or tablet.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Deep Web vs. Dark Web",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The Deep Web is made up of information you can't get to from Google. Library archives, private databases, online banking accounts, subscription-only magazines, and court dockets are all things you'll find on the Deep Web. Although the Deep Web sounds mysterious, you've likely spent time there!",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Basically, anything that requires a password, subscription, or even a CAPTCHA to access is part of the Deep Web.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The Deep Web is not the Dark Web. While the Dark Web requires using a special web browser to access anonymous websites, anyone can find information on the Deep Web through a regular web browser like Chrome or Safari. Unlike browsing the depths of the Dark Web, checking out sites on the Deep Web is just as safe as browsing any other website.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "The Dark Web refers to a small sliver of the web that is impossible to access without special software and links. Since the Dark Web's focus is on anonymity, it's home to a lot of illicit content, which gives it a bad reputation.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Although the Dark Web is most known for its illegal marketplaces, it's also used to provide anonymity to journalists, political dissidents, whistleblowers, and the like.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Browsing the Dark Web with Tor",
+      "revised": "ff"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Download and install Tor. Dark Web addresses typically look like long strings of letters and numbers and always end with .onion. Unlike browsing the Deep Web, you'll need a special web browser to browse the Dark Web because of these strange addresses. You can find Tor, the most popular browser used to access the Dark Web, at https://www.torproject.org/download.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Tor has some added features for security, including the ability to change your location so that websites think you're in another region.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Connect to Tor. Open Tor and click Connect. This will open the Tor home page.",
+      "revised": "f"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "33079601",
+      "old_id": "32962541",
+      "base": "Tor recommends that you don't maximize the Tor window, as doing so will publicize your screen size—this could be problematic if you're trying to be anonymous.",
+      "revised": "ik heb een kursuz gedaan over porno in de jumbo het is heeeeeel fijn om die mensen daar te zien en te ruiken maar wat ik het grappigte"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "30345884",
+      "old_id": "30098986",
+      "base": "Try a website's dedicated search engine. Many websites have search engines built into them, which allow you to find information on the site that isn't index by Google or Bing. The information you find on these internal search engines is part of the Deep Web. Millions of websites have their own search engines, but here are a few that you may find interesting",
+      "revised": "Elephind indexes nearly 4 million newspapers."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "30345884",
+      "old_id": "30098986",
+      "base": "Elephind indexes nearly 4 million newspapers.",
+      "revised": "Access the Deep Web at Archive.org"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "30345884",
+      "old_id": "30098986",
+      "base": "If you're using a Wi-Fi connection, password-protect it if you haven't yet done so.",
+      "revised": "The Deep Web vs . The Dark Web"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "29911524",
+      "old_id": "29819242",
+      "base": "Go to http ://www. searchengineguide . com / searchengines . html",
+      "revised": "Project Muse lets you search peer-reviewed academic journal articles and e-books about the humanities."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "29911524",
+      "old_id": "29819242",
+      "base": "While most Dark Web horror stories are nothing more than campfire tales , you should refrain from contacting anyone or downloading items from the Dark Web.",
+      "revised": "A kill switch for when your VPN goes down."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "29911524",
+      "old_id": "29819242",
+      "base": "Linux is strongly recommended for people who plan on using the Dark Web, with Tails being a common option.",
+      "revised": "Anonymous sign-up."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "26248711",
+      "old_id": "26138719",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "24409695",
+      "old_id": "24400305",
+      "base": "If you don't have a library card , you can usually get one free at any branch of your local public library .",
+      "revised": "The Deep Web is radically different than the Dark Web, which is often used to conduct illicit or anonymous activity."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "24409695",
+      "old_id": "24400305",
+      "base": "Sites may load more slowly, because you're bouncing your Web requests through the Tor protocol .",
+      "revised": "Go to http://www.searchengineguide.com/searchengines.html"
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "22411364",
+      "old_id": "22411348",
+      "base": "good!",
+      "revised": "You will an active library card to use the public library's deep Web resources."
+    },
+    {
+      "article_title": "Access-the-Deep-Web",
+      "bleu": 0,
+      "diff_id": "16386731",
+      "old_id": "15996657",
+      "base": "Warnings",
+      "revised": "Find deep Web resources . On the library Website, look for links that say things like Research, Online Resources, or Databases, and then click a link that seems similar to that ."
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "26248788",
+      "old_id": "25743479",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Negotiate contracts so that royalties are payable at regular intervals. If possible, negotiate royalties so that they can be paid monthly, quarterly or semi-annually. Make sure the artist or contract holder is fully aware of when they will receive their payments.",
+      "revised": "Setting Up for Royalty Payments"
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Things You'll Need",
+      "revised": "Reducing Your Risk of Mistakes"
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Royalty accountant",
+      "revised": "For example, some a licensee may forget to incorporate consideration of their business model (payment timing, tax structure, etc.) in the contract. This may result in unintentionally low or late payments to the licensor. In this case, the licensee would likely lose a court case over the royalties owed and be liable for more costs."
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Royalty department",
+      "revised": "Save all paperwork that relates to the payment of royalties. Artists or patent-holders can and will ask for proof of sales, use and payments. Paperwork saved should include, in addition to the original contract, any ledger entries, financial statements, sales or payments receipts, and any additions or alterations made to the original agreement."
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Self -audit",
+      "revised": "Document any verbal agreements or revisions. Either party to a royalty agreement may at any point verbally suggest or institute a change to the contract. If this change is not properly instituted into the accounting procedures and the official contract, this may result in your licensor demanding additional payments due to a verbal agreement that you have no official record of. Be sure to institute a policy of formally adding and verifying any contract revisions to avoid this situation."
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "Sources and Citations",
+      "revised": "Tips"
+    },
+    {
+      "article_title": "Account-for-Royalty-Payments",
+      "bleu": 0,
+      "diff_id": "18978623",
+      "old_id": "18966935",
+      "base": "http://www.easyroyaltiesusa.com/support/royalty-software/ http://www.easyroyaltiesusa.com/support/royalty-software/ ]",
+      "revised": "Warnings"
+    },
+    {
+      "article_title": "Acer-Screen-Flickering",
+      "bleu": 0,
+      "diff_id": "32773794",
+      "old_id": "32772977",
+      "base": "Changing Refresh Rate",
+      "revised": "Fixing the Flickering"
+    },
+    {
+      "article_title": "Acer-Screen-Flickering",
+      "bleu": 0,
+      "diff_id": "32772977",
+      "old_id": "32486602",
+      "base": "Using Task Manager",
+      "revised": "What causes an Acer screen to flicker?"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "26248830",
+      "old_id": "25738961",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "22968361",
+      "old_id": "22889295",
+      "base": "Tips",
+      "revised": "Writing a Great Story"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "22968361",
+      "old_id": "22889295",
+      "base": "Warnings",
+      "revised": "Make Your Story Stand Out"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "13878324",
+      "old_id": "13710334",
+      "base": "Make sure you have good grammar and an enticing plot in your work(s). Don't write a story about drying paint (No one wants to read about that)!",
+      "revised": "Be fascinating"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "13878324",
+      "old_id": "13710334",
+      "base": "Don't be rude, sarcastic, or mean to anyone, even if they seem like pains in the necks. Try being the exact opposite and you'll gain lots of followers and readers - remember, treat other people the way you want to be treated.",
+      "revised": "Getting known"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "12455263",
+      "old_id": "12379359",
+      "base": "Remind your readers to vote",
+      "revised": "Don't ask for votes or beg for comments."
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "12270450",
+      "old_id": "12259932",
+      "base": "Support other writers, they might return the love!",
+      "revised": "Interact with your followers and always reply to comments on your stories thanking them for reading and commenting"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "12270450",
+      "old_id": "12259932",
+      "base": "Interact with your followers and always reply to comments on your stories thanking them for reading and commenting",
+      "revised": "Join clubs. It will help you get noticed"
+    },
+    {
+      "article_title": "Achieve-Fame-on-Wattpad",
+      "bleu": 0,
+      "diff_id": "11664038",
+      "old_id": "11455309",
+      "base": "Support other writers, they might return the love!",
+      "revised": "Interact with your followers and always reply to comments on your stories thanking them for reading and commenting"
+    },
+    {
+      "article_title": "Acidify-Urine",
+      "bleu": 0,
+      "diff_id": "26248874",
+      "old_id": "25873473",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "26248881",
+      "old_id": "25667800",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "25425655",
+      "old_id": "25366663",
+      "base": "Starting",
+      "revised": "Set a realistic goal. Your goal doesn’t need to represent your endpoint with the skill. It should, however, encourage you to grow and push yourself as you learn your new skill. If, for example, you want to learn web design, your goal may be to build yourself an online portfolio that you design from scratch."
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "25425655",
+      "old_id": "25366663",
+      "base": "If, for example, you’re learning metal restoration, it’s important to first understand basic chemistry first. Once you have that down, though , you can choose if you want to prioritize working on iron, copper, steel, or other metals .",
+      "revised": "Building Your Skill"
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "25225955",
+      "old_id": "24926794",
+      "base": "Move around . The brain makes connections between what you’re learning and the environment you’re in at the time . If you have information you’ll need to recall in various situations , then change up how and where you study.",
+      "revised": "Starting"
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "25225955",
+      "old_id": "24926794",
+      "base": "Mastering it",
+      "revised": "Break your goal down into steps. Even reasonable goals can feel overwhelming if you don’t know where to start. Start by breaking your goal down into small steps. The exact number of steps you’ll need will depend on your goal."
+    },
+    {
+      "article_title": "Acquire-New-Skills",
+      "bleu": 0,
+      "diff_id": "20606559",
+      "old_id": "19259889",
+      "base": "Act",
+      "revised": "How to Achieve Your Full Potential"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "31287290",
+      "old_id": "31036211",
+      "base": "Fortunately , private investigators cannot enter your home without your permission or break traffic laws to catch up to you . However, they can take pictures or videos of your property from windows so be sure to cover your curtains .",
+      "revised": "Tips"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "31287290",
+      "old_id": "31036211",
+      "base": "If you accidentally post the wrong stuff, do not delete it. Most likely the insurance company took a screenshot of it. If you delete it , they can argue you tried to destroy evidence that can seriously harm your case .",
+      "revised": "Warnings"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "26248909",
+      "old_id": "25812576",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Determine any injuries",
+      "revised": "Ensuring Safety"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Call the police",
+      "revised": "If someone is unconscious or has neck pain, moving them may cause serious harm. Leave them in place until medical personnel arrives, unless leaving them in place would endanger them (i.e. they are lying in traffic, their car is on fire, etc.) ."
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Exchange information < br >< br > center|550px",
+      "revised": "Stay on the phone with the police until they arrive or instruct you to hang up. Many 911 operators can provide safety instructions."
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Take pictures",
+      "revised": "Obtain the name and badge numbers of the police who arrive, in case your insurance agent or lawyer needs to contact them."
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Retain witnesses",
+      "revised": "Turn on hazards and set up cones or flares if you can’t move your car. Particularly on the highway, anything you can do to alert oncoming traffic that there is a disabled vehicle in the road will increase your safety. < ref > http://www.edmunds.com/car-safety/what-to-do-after-a-car-accident.html < /ref"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "Document medical treatment",
+      "revised": "Gathering Information"
+    },
+    {
+      "article_title": "Act-After-a-Car-Accident",
+      "bleu": 0,
+      "diff_id": "17672221",
+      "old_id": "17111934",
+      "base": "File an insurance claim",
+      "revised": "Be polite, but do not apologize. If you say, “I’m so sorry I hit you,” you may be admitting legal liability for the accident. Try not to admit guilt unnecessarily like this, as it may not be clear who was at fault in the immediate aftermath."
+    },
+    {
+      "article_title": "Act-Around-a-Celebrity",
+      "bleu": 0,
+      "diff_id": "26248921",
+      "old_id": "25130046",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "33630094",
+      "old_id": "33630047",
+      "base": "How to Act Like Royalty",
+      "revised": "Royal Etiquette Practices"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "33630047",
+      "old_id": "33451255",
+      "base": "Mastering the Regal Posture and Gait of a Princess",
+      "revised": "How to Behave Like Royalty"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "33630047",
+      "old_id": "33451255",
+      "base": "Don't be snotty.",
+      "revised": "Avoid acting snotty or pretentious ."
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "26249072",
+      "old_id": "26060399",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "20066753",
+      "old_id": "19997622",
+      "base": "Behaving Like Royalty",
+      "revised": "Executing a Princely Walk and Posture"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "20066753",
+      "old_id": "19997622",
+      "base": "Treat everyone you meet as though they too are royal. Royals make everyone feel important and valued.",
+      "revised": "Turn your toes out at a slight angle ."
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "20066753",
+      "old_id": "19997622",
+      "base": "Take the time to talk to people. Listen to their concerns, stories, and requests.",
+      "revised": "Keep your knees together ."
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "20066753",
+      "old_id": "19997622",
+      "base": "Stopping yourself from correcting others.",
+      "revised": "Whenever possible, avoid walking in a frantic rush ."
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "20066753",
+      "old_id": "19997622",
+      "base": "Remain composed during irritating or embarrassing situations. Princesses are expected to handle every situation with grace and poise . Instead of reacting negatively, she chooses to remain calm, collected, and positive. This conscious choice allows her to remain in control of her emotions, actions, and words . Develop your composure by",
+      "revised": "Presenting Yourself as a Princess"
+    },
+    {
+      "article_title": "Act-and-Look-Like-Royalty",
+      "bleu": 0,
+      "diff_id": "10772319",
+      "old_id": "10587119",
+      "base": "If you love everyone too much, you will start to become scary .",
+      "revised": "Don't hate yourself."
+    },
+    {
+      "article_title": "Activate-Almonds",
+      "bleu": 0,
+      "diff_id": "26249111",
+      "old_id": "25511957",
+      "base": "Sources and Citations",
+      "revised": "References"
+    },
+    {
+      "article_title": "Activate-Call-Forwarding",
+      "bleu": 0,
+      "diff_id": "33627358",
+      "old_id": "32627071",
+      "base": "Divert all calls: *21* (phone number to forward to)",
+      "revised": "On Android, enable call forwarding in Phone > menu > Settings > Calls ( or More Settings ) > Call Forwarding."
+    },
+    {
+      "article_title": "Activate-Call-Forwarding",
+      "bleu": 0,
+      "diff_id": "33627358",
+      "old_id": "32627071",
+      "base": "Tap Call Forwarding. It’s toward the bottom of the “CALLS” section .",
+      "revised": "If you're using iOS 17 or earlier, you can skip this step."
+    },
+    {
+      "article_title": "Activate-Call-Forwarding",
+      "bleu": 0,
+      "diff_id": "33627358",
+      "old_id": "32627071",
+      "base": "Landline ( North America )",
+      "revised": "Using Call Divert Codes (Mobile)"
+    },
+    {
+      "article_title": "Activate-Call-Forwarding",
+      "bleu": 0,
+      "diff_id": "33627358",
+      "old_id": "32627071",
+      "base": "Some phone providers require you to sign up for call forwarding/ diversion at an additional cost . This method will only work if your service supports call forwarding.",
+      "revised": "Verizon"
+    }
+  ]
+}

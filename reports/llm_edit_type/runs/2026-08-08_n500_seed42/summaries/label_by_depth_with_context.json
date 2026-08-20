@@ -1,0 +1,42 @@
+{
+  "1": {
+    "spelling_grammar": 20,
+    "paraphrase": 0,
+    "info_deletion": 101,
+    "info_modification_insertion": 66,
+    "other": 13,
+    "_n": 200
+  },
+  "2": {
+    "spelling_grammar": 119,
+    "paraphrase": 0,
+    "info_deletion": 0,
+    "info_modification_insertion": 0,
+    "other": 1,
+    "_n": 120
+  },
+  "3": {
+    "spelling_grammar": 80,
+    "paraphrase": 0,
+    "info_deletion": 0,
+    "info_modification_insertion": 0,
+    "other": 0,
+    "_n": 80
+  },
+  "4": {
+    "spelling_grammar": 50,
+    "paraphrase": 0,
+    "info_deletion": 0,
+    "info_modification_insertion": 0,
+    "other": 0,
+    "_n": 50
+  },
+  "5+": {
+    "spelling_grammar": 48,
+    "paraphrase": 0,
+    "info_deletion": 0,
+    "info_modification_insertion": 0,
+    "other": 1,
+    "_n": 49
+  }
+}

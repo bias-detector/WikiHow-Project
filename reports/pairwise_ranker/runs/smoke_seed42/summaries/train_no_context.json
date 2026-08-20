@@ -1,0 +1,57 @@
+{
+  "mode": "no_context",
+  "device": "mps",
+  "vocab_size": 9101,
+  "n_train": 2000,
+  "n_dev": 21722,
+  "best_dev_accuracy": 0.5596630144553908,
+  "final_dev": {
+    "accuracy": 0.5596630144553908,
+    "correct": 12157,
+    "n": 21722,
+    "loss": 0.8720908354586763,
+    "by_depth": {
+      "1": {
+        "correct": 10001,
+        "n": 17460,
+        "accuracy": 0.5727949599083619
+      },
+      "2": {
+        "correct": 1716,
+        "n": 3310,
+        "accuracy": 0.518429003021148
+      },
+      "3": {
+        "correct": 340,
+        "n": 714,
+        "accuracy": 0.47619047619047616
+      },
+      "4": {
+        "correct": 71,
+        "n": 160,
+        "accuracy": 0.44375
+      },
+      "5+": {
+        "correct": 29,
+        "n": 78,
+        "accuracy": 0.3717948717948718
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9307615871429443,
+      "dev_accuracy": 0.5596630144553908,
+      "dev_loss": 0.8720908354586763
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8407058029174804,
+      "dev_accuracy": 0.5565325476475462,
+      "dev_loss": 0.8781463032587162
+    }
+  ],
+  "seconds": 300.8408782482147,
+  "checkpoint": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/smoke_seed42/checkpoints/no_context.pt"
+}

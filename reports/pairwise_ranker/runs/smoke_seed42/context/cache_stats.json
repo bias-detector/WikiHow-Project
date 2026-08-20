@@ -1,0 +1,23 @@
+[
+  {
+    "split": "train",
+    "n_pairs": 500,
+    "n_new": 500,
+    "n_already_cached": 0,
+    "out": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/smoke_seed42/context/train.jsonl"
+  },
+  {
+    "split": "dev",
+    "n_pairs": 500,
+    "n_new": 500,
+    "n_already_cached": 0,
+    "out": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/smoke_seed42/context/dev.jsonl"
+  },
+  {
+    "split": "test",
+    "n_pairs": 500,
+    "n_new": 500,
+    "n_already_cached": 0,
+    "out": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/smoke_seed42/context/test.jsonl"
+  }
+]

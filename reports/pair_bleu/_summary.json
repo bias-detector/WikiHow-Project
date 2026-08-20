@@ -1,0 +1,108 @@
+{
+  "input_folder": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/data/vandal_free",
+  "articles_processed": 7673,
+  "articles_skipped": 0,
+  "pair_count": 390815,
+  "bleu": {
+    "mean": 0.393651,
+    "median": 0.235783,
+    "p10": 0.0,
+    "p25": 0.007426,
+    "p75": 0.829318,
+    "p90": 0.937001,
+    "min": 0,
+    "max": 0.999775
+  },
+  "histogram": [
+    {
+      "bin": "[0.0, 0.1)",
+      "lo": 0.0,
+      "hi": 0.1,
+      "count": 176567,
+      "pct": 45.18
+    },
+    {
+      "bin": "[0.1, 0.2)",
+      "lo": 0.1,
+      "hi": 0.2,
+      "count": 16069,
+      "pct": 4.11
+    },
+    {
+      "bin": "[0.2, 0.3)",
+      "lo": 0.2,
+      "hi": 0.3,
+      "count": 11559,
+      "pct": 2.96
+    },
+    {
+      "bin": "[0.3, 0.4)",
+      "lo": 0.3,
+      "hi": 0.4,
+      "count": 8363,
+      "pct": 2.14
+    },
+    {
+      "bin": "[0.4, 0.5)",
+      "lo": 0.4,
+      "hi": 0.5,
+      "count": 9791,
+      "pct": 2.51
+    },
+    {
+      "bin": "[0.5, 0.6)",
+      "lo": 0.5,
+      "hi": 0.6,
+      "count": 12470,
+      "pct": 3.19
+    },
+    {
+      "bin": "[0.6, 0.7)",
+      "lo": 0.6,
+      "hi": 0.7,
+      "count": 21185,
+      "pct": 5.42
+    },
+    {
+      "bin": "[0.7, 0.8)",
+      "lo": 0.7,
+      "hi": 0.8,
+      "count": 26580,
+      "pct": 6.8
+    },
+    {
+      "bin": "[0.8, 0.9)",
+      "lo": 0.8,
+      "hi": 0.9,
+      "count": 43240,
+      "pct": 11.06
+    },
+    {
+      "bin": "[0.9, 1.0]",
+      "lo": 0.9,
+      "hi": 1.0,
+      "count": 64991,
+      "pct": 16.63
+    }
+  ],
+  "retention_bands": {
+    "bleu_le_0.1": {
+      "count": 176567,
+      "pct": 45.18
+    },
+    "bleu_le_0.2": {
+      "count": 192636,
+      "pct": 49.29
+    },
+    "bleu_le_0.3": {
+      "count": 204195,
+      "pct": 52.25
+    },
+    "current_filter_0.3_lt_bleu_le_0.9": {
+      "count": 121629,
+      "pct": 31.12
+    }
+  },
+  "lowest_n": 200,
+  "csv_written": false
+}

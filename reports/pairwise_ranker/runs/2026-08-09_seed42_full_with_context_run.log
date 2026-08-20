@@ -1,0 +1,1286 @@
+=== stanza context cache ===
+Stanza context: dev
+  dev.jsonl: total=21722 cached=0 todo=21722 workers=4
+  dev.jsonl: processed 200/21722
+  dev.jsonl: processed 400/21722
+  dev.jsonl: processed 600/21722
+  dev.jsonl: processed 800/21722
+  dev.jsonl: processed 1000/21722
+  dev.jsonl: processed 1200/21722
+  dev.jsonl: processed 1400/21722
+  dev.jsonl: processed 1600/21722
+  dev.jsonl: processed 1800/21722
+  dev.jsonl: processed 2000/21722
+  dev.jsonl: processed 2200/21722
+  dev.jsonl: processed 2400/21722
+  dev.jsonl: processed 2600/21722
+  dev.jsonl: processed 2800/21722
+  dev.jsonl: processed 3000/21722
+  dev.jsonl: processed 3200/21722
+  dev.jsonl: processed 3400/21722
+  dev.jsonl: processed 3600/21722
+  dev.jsonl: processed 3800/21722
+  dev.jsonl: processed 4000/21722
+  dev.jsonl: processed 4200/21722
+  dev.jsonl: processed 4400/21722
+  dev.jsonl: processed 4600/21722
+  dev.jsonl: processed 4800/21722
+  dev.jsonl: processed 5000/21722
+  dev.jsonl: processed 5200/21722
+  dev.jsonl: processed 5400/21722
+  dev.jsonl: processed 5600/21722
+  dev.jsonl: processed 5800/21722
+  dev.jsonl: processed 6000/21722
+  dev.jsonl: processed 6200/21722
+  dev.jsonl: processed 6400/21722
+  dev.jsonl: processed 6600/21722
+  dev.jsonl: processed 6800/21722
+  dev.jsonl: processed 7000/21722
+  dev.jsonl: processed 7200/21722
+  dev.jsonl: processed 7400/21722
+  dev.jsonl: processed 7600/21722
+  dev.jsonl: processed 7800/21722
+  dev.jsonl: processed 8000/21722
+  dev.jsonl: processed 8200/21722
+  dev.jsonl: processed 8400/21722
+  dev.jsonl: processed 8600/21722
+  dev.jsonl: processed 8800/21722
+  dev.jsonl: processed 9000/21722
+  dev.jsonl: processed 9200/21722
+  dev.jsonl: processed 9400/21722
+  dev.jsonl: processed 9600/21722
+  dev.jsonl: processed 9800/21722
+  dev.jsonl: processed 10000/21722
+  dev.jsonl: processed 10200/21722
+  dev.jsonl: processed 10400/21722
+  dev.jsonl: processed 10600/21722
+  dev.jsonl: processed 10800/21722
+  dev.jsonl: processed 11000/21722
+  dev.jsonl: processed 11200/21722
+  dev.jsonl: processed 11400/21722
+  dev.jsonl: processed 11600/21722
+  dev.jsonl: processed 11800/21722
+  dev.jsonl: processed 12000/21722
+  dev.jsonl: processed 12200/21722
+  dev.jsonl: processed 12400/21722
+  dev.jsonl: processed 12600/21722
+  dev.jsonl: processed 12800/21722
+  dev.jsonl: processed 13000/21722
+  dev.jsonl: processed 13200/21722
+  dev.jsonl: processed 13400/21722
+  dev.jsonl: processed 13600/21722
+  dev.jsonl: processed 13800/21722
+  dev.jsonl: processed 14000/21722
+  dev.jsonl: processed 14200/21722
+  dev.jsonl: processed 14400/21722
+  dev.jsonl: processed 14600/21722
+  dev.jsonl: processed 14800/21722
+  dev.jsonl: processed 15000/21722
+  dev.jsonl: processed 15200/21722
+  dev.jsonl: processed 15400/21722
+  dev.jsonl: processed 15600/21722
+  dev.jsonl: processed 15800/21722
+  dev.jsonl: processed 16000/21722
+  dev.jsonl: processed 16200/21722
+  dev.jsonl: processed 16400/21722
+  dev.jsonl: processed 16600/21722
+  dev.jsonl: processed 16800/21722
+  dev.jsonl: processed 17000/21722
+  dev.jsonl: processed 17200/21722
+  dev.jsonl: processed 17400/21722
+  dev.jsonl: processed 17600/21722
+  dev.jsonl: processed 17800/21722
+  dev.jsonl: processed 18000/21722
+  dev.jsonl: processed 18200/21722
+  dev.jsonl: processed 18400/21722
+  dev.jsonl: processed 18600/21722
+  dev.jsonl: processed 18800/21722
+  dev.jsonl: processed 19000/21722
+  dev.jsonl: processed 19200/21722
+  dev.jsonl: processed 19400/21722
+  dev.jsonl: processed 19600/21722
+  dev.jsonl: processed 19800/21722
+  dev.jsonl: processed 20000/21722
+  dev.jsonl: processed 20200/21722
+  dev.jsonl: processed 20400/21722
+  dev.jsonl: processed 20600/21722
+  dev.jsonl: processed 20800/21722
+  dev.jsonl: processed 21000/21722
+  dev.jsonl: processed 21200/21722
+  dev.jsonl: processed 21400/21722
+  dev.jsonl: processed 21600/21722
+  dev.jsonl: processed 21722/21722
+Stanza context: test
+  test.jsonl: total=20371 cached=0 todo=20371 workers=4
+  test.jsonl: processed 200/20371
+  test.jsonl: processed 400/20371
+  test.jsonl: processed 600/20371
+  test.jsonl: processed 800/20371
+  test.jsonl: processed 1000/20371
+  test.jsonl: processed 1200/20371
+  test.jsonl: processed 1400/20371
+  test.jsonl: processed 1600/20371
+  test.jsonl: processed 1800/20371
+  test.jsonl: processed 2000/20371
+  test.jsonl: processed 2200/20371
+  test.jsonl: processed 2400/20371
+  test.jsonl: processed 2600/20371
+  test.jsonl: processed 2800/20371
+  test.jsonl: processed 3000/20371
+  test.jsonl: processed 3200/20371
+  test.jsonl: processed 3400/20371
+  test.jsonl: processed 3600/20371
+  test.jsonl: processed 3800/20371
+  test.jsonl: processed 4000/20371
+  test.jsonl: processed 4200/20371
+  test.jsonl: processed 4400/20371
+  test.jsonl: processed 4600/20371
+  test.jsonl: processed 4800/20371
+  test.jsonl: processed 5000/20371
+  test.jsonl: processed 5200/20371
+  test.jsonl: processed 5400/20371
+  test.jsonl: processed 5600/20371
+  test.jsonl: processed 5800/20371
+  test.jsonl: processed 6000/20371
+  test.jsonl: processed 6200/20371
+  test.jsonl: processed 6400/20371
+  test.jsonl: processed 6600/20371
+  test.jsonl: processed 6800/20371
+  test.jsonl: processed 7000/20371
+  test.jsonl: processed 7200/20371
+  test.jsonl: processed 7400/20371
+  test.jsonl: processed 7600/20371
+  test.jsonl: processed 7800/20371
+  test.jsonl: processed 8000/20371
+  test.jsonl: processed 8200/20371
+  test.jsonl: processed 8400/20371
+  test.jsonl: processed 8600/20371
+  test.jsonl: processed 8800/20371
+  test.jsonl: processed 9000/20371
+  test.jsonl: processed 9200/20371
+  test.jsonl: processed 9400/20371
+  test.jsonl: processed 9600/20371
+  test.jsonl: processed 9800/20371
+  test.jsonl: processed 10000/20371
+  test.jsonl: processed 10200/20371
+  test.jsonl: processed 10400/20371
+  test.jsonl: processed 10600/20371
+  test.jsonl: processed 10800/20371
+  test.jsonl: processed 11000/20371
+  test.jsonl: processed 11200/20371
+  test.jsonl: processed 11400/20371
+  test.jsonl: processed 11600/20371
+  test.jsonl: processed 11800/20371
+  test.jsonl: processed 12000/20371
+  test.jsonl: processed 12200/20371
+  test.jsonl: processed 12400/20371
+  test.jsonl: processed 12600/20371
+  test.jsonl: processed 12800/20371
+  test.jsonl: processed 13000/20371
+  test.jsonl: processed 13200/20371
+  test.jsonl: processed 13400/20371
+  test.jsonl: processed 13600/20371
+  test.jsonl: processed 13800/20371
+  test.jsonl: processed 14000/20371
+  test.jsonl: processed 14200/20371
+  test.jsonl: processed 14400/20371
+  test.jsonl: processed 14600/20371
+  test.jsonl: processed 14800/20371
+  test.jsonl: processed 15000/20371
+  test.jsonl: processed 15200/20371
+  test.jsonl: processed 15400/20371
+  test.jsonl: processed 15600/20371
+  test.jsonl: processed 15800/20371
+  test.jsonl: processed 16000/20371
+  test.jsonl: processed 16200/20371
+  test.jsonl: processed 16400/20371
+  test.jsonl: processed 16600/20371
+  test.jsonl: processed 16800/20371
+  test.jsonl: processed 17000/20371
+  test.jsonl: processed 17200/20371
+  test.jsonl: processed 17400/20371
+  test.jsonl: processed 17600/20371
+  test.jsonl: processed 17800/20371
+  test.jsonl: processed 18000/20371
+  test.jsonl: processed 18200/20371
+  test.jsonl: processed 18400/20371
+  test.jsonl: processed 18600/20371
+  test.jsonl: processed 18800/20371
+  test.jsonl: processed 19000/20371
+  test.jsonl: processed 19200/20371
+  test.jsonl: processed 19400/20371
+  test.jsonl: processed 19600/20371
+  test.jsonl: processed 19800/20371
+  test.jsonl: processed 20000/20371
+  test.jsonl: processed 20200/20371
+  test.jsonl: processed 20371/20371
+Stanza context: train
+  train.jsonl: total=167850 cached=0 todo=167850 workers=4
+  train.jsonl: processed 200/167850
+  train.jsonl: processed 400/167850
+  train.jsonl: processed 600/167850
+  train.jsonl: processed 800/167850
+  train.jsonl: processed 1000/167850
+  train.jsonl: processed 1200/167850
+  train.jsonl: processed 1400/167850
+  train.jsonl: processed 1600/167850
+  train.jsonl: processed 1800/167850
+  train.jsonl: processed 2000/167850
+  train.jsonl: processed 2200/167850
+  train.jsonl: processed 2400/167850
+  train.jsonl: processed 2600/167850
+  train.jsonl: processed 2800/167850
+  train.jsonl: processed 3000/167850
+  train.jsonl: processed 3200/167850
+  train.jsonl: processed 3400/167850
+  train.jsonl: processed 3600/167850
+  train.jsonl: processed 3800/167850
+  train.jsonl: processed 4000/167850
+  train.jsonl: processed 4200/167850
+  train.jsonl: processed 4400/167850
+  train.jsonl: processed 4600/167850
+  train.jsonl: processed 4800/167850
+  train.jsonl: processed 5000/167850
+  train.jsonl: processed 5200/167850
+  train.jsonl: processed 5400/167850
+  train.jsonl: processed 5600/167850
+  train.jsonl: processed 5800/167850
+  train.jsonl: processed 6000/167850
+  train.jsonl: processed 6200/167850
+  train.jsonl: processed 6400/167850
+  train.jsonl: processed 6600/167850
+  train.jsonl: processed 6800/167850
+  train.jsonl: processed 7000/167850
+  train.jsonl: processed 7200/167850
+  train.jsonl: processed 7400/167850
+  train.jsonl: processed 7600/167850
+  train.jsonl: processed 7800/167850
+  train.jsonl: processed 8000/167850
+  train.jsonl: processed 8200/167850
+  train.jsonl: processed 8400/167850
+  train.jsonl: processed 8600/167850
+  train.jsonl: processed 8800/167850
+  train.jsonl: processed 9000/167850
+  train.jsonl: processed 9200/167850
+  train.jsonl: processed 9400/167850
+  train.jsonl: processed 9600/167850
+  train.jsonl: processed 9800/167850
+  train.jsonl: processed 10000/167850
+  train.jsonl: processed 10200/167850
+  train.jsonl: processed 10400/167850
+  train.jsonl: processed 10600/167850
+  train.jsonl: processed 10800/167850
+  train.jsonl: processed 11000/167850
+  train.jsonl: processed 11200/167850
+  train.jsonl: processed 11400/167850
+  train.jsonl: processed 11600/167850
+  train.jsonl: processed 11800/167850
+  train.jsonl: processed 12000/167850
+  train.jsonl: processed 12200/167850
+  train.jsonl: processed 12400/167850
+  train.jsonl: processed 12600/167850
+  train.jsonl: processed 12800/167850
+  train.jsonl: processed 13000/167850
+  train.jsonl: processed 13200/167850
+  train.jsonl: processed 13400/167850
+  train.jsonl: processed 13600/167850
+  train.jsonl: processed 13800/167850
+  train.jsonl: processed 14000/167850
+  train.jsonl: processed 14200/167850
+  train.jsonl: processed 14400/167850
+  train.jsonl: processed 14600/167850
+  train.jsonl: processed 14800/167850
+  train.jsonl: processed 15000/167850
+  train.jsonl: processed 15200/167850
+  train.jsonl: processed 15400/167850
+  train.jsonl: processed 15600/167850
+  train.jsonl: processed 15800/167850
+  train.jsonl: processed 16000/167850
+  train.jsonl: processed 16200/167850
+  train.jsonl: processed 16400/167850
+  train.jsonl: processed 16600/167850
+  train.jsonl: processed 16800/167850
+  train.jsonl: processed 17000/167850
+  train.jsonl: processed 17200/167850
+  train.jsonl: processed 17400/167850
+  train.jsonl: processed 17600/167850
+  train.jsonl: processed 17800/167850
+  train.jsonl: processed 18000/167850
+  train.jsonl: processed 18200/167850
+  train.jsonl: processed 18400/167850
+  train.jsonl: processed 18600/167850
+  train.jsonl: processed 18800/167850
+  train.jsonl: processed 19000/167850
+  train.jsonl: processed 19200/167850
+  train.jsonl: processed 19400/167850
+  train.jsonl: processed 19600/167850
+  train.jsonl: processed 19800/167850
+  train.jsonl: processed 20000/167850
+  train.jsonl: processed 20200/167850
+  train.jsonl: processed 20400/167850
+  train.jsonl: processed 20600/167850
+  train.jsonl: processed 20800/167850
+  train.jsonl: processed 21000/167850
+  train.jsonl: processed 21200/167850
+  train.jsonl: processed 21400/167850
+  train.jsonl: processed 21600/167850
+  train.jsonl: processed 21800/167850
+  train.jsonl: processed 22000/167850
+  train.jsonl: processed 22200/167850
+  train.jsonl: processed 22400/167850
+  train.jsonl: processed 22600/167850
+  train.jsonl: processed 22800/167850
+  train.jsonl: processed 23000/167850
+  train.jsonl: processed 23200/167850
+  train.jsonl: processed 23400/167850
+  train.jsonl: processed 23600/167850
+  train.jsonl: processed 23800/167850
+  train.jsonl: processed 24000/167850
+  train.jsonl: processed 24200/167850
+  train.jsonl: processed 24400/167850
+  train.jsonl: processed 24600/167850
+  train.jsonl: processed 24800/167850
+  train.jsonl: processed 25000/167850
+  train.jsonl: processed 25200/167850
+  train.jsonl: processed 25400/167850
+  train.jsonl: processed 25600/167850
+  train.jsonl: processed 25800/167850
+  train.jsonl: processed 26000/167850
+  train.jsonl: processed 26200/167850
+  train.jsonl: processed 26400/167850
+  train.jsonl: processed 26600/167850
+  train.jsonl: processed 26800/167850
+  train.jsonl: processed 27000/167850
+  train.jsonl: processed 27200/167850
+  train.jsonl: processed 27400/167850
+  train.jsonl: processed 27600/167850
+  train.jsonl: processed 27800/167850
+  train.jsonl: processed 28000/167850
+  train.jsonl: processed 28200/167850
+  train.jsonl: processed 28400/167850
+  train.jsonl: processed 28600/167850
+  train.jsonl: processed 28800/167850
+  train.jsonl: processed 29000/167850
+  train.jsonl: processed 29200/167850
+  train.jsonl: processed 29400/167850
+  train.jsonl: processed 29600/167850
+  train.jsonl: processed 29800/167850
+  train.jsonl: processed 30000/167850
+  train.jsonl: processed 30200/167850
+  train.jsonl: processed 30400/167850
+  train.jsonl: processed 30600/167850
+  train.jsonl: processed 30800/167850
+  train.jsonl: processed 31000/167850
+  train.jsonl: processed 31200/167850
+  train.jsonl: processed 31400/167850
+  train.jsonl: processed 31600/167850
+  train.jsonl: processed 31800/167850
+  train.jsonl: processed 32000/167850
+  train.jsonl: processed 32200/167850
+  train.jsonl: processed 32400/167850
+  train.jsonl: processed 32600/167850
+  train.jsonl: processed 32800/167850
+  train.jsonl: processed 33000/167850
+  train.jsonl: processed 33200/167850
+  train.jsonl: processed 33400/167850
+  train.jsonl: processed 33600/167850
+  train.jsonl: processed 33800/167850
+  train.jsonl: processed 34000/167850
+  train.jsonl: processed 34200/167850
+  train.jsonl: processed 34400/167850
+  train.jsonl: processed 34600/167850
+  train.jsonl: processed 34800/167850
+  train.jsonl: processed 35000/167850
+  train.jsonl: processed 35200/167850
+  train.jsonl: processed 35400/167850
+  train.jsonl: processed 35600/167850
+  train.jsonl: processed 35800/167850
+  train.jsonl: processed 36000/167850
+  train.jsonl: processed 36200/167850
+  train.jsonl: processed 36400/167850
+  train.jsonl: processed 36600/167850
+  train.jsonl: processed 36800/167850
+  train.jsonl: processed 37000/167850
+  train.jsonl: processed 37200/167850
+  train.jsonl: processed 37400/167850
+  train.jsonl: processed 37600/167850
+  train.jsonl: processed 37800/167850
+  train.jsonl: processed 38000/167850
+  train.jsonl: processed 38200/167850
+  train.jsonl: processed 38400/167850
+  train.jsonl: processed 38600/167850
+  train.jsonl: processed 38800/167850
+  train.jsonl: processed 39000/167850
+  train.jsonl: processed 39200/167850
+  train.jsonl: processed 39400/167850
+  train.jsonl: processed 39600/167850
+  train.jsonl: processed 39800/167850
+  train.jsonl: processed 40000/167850
+  train.jsonl: processed 40200/167850
+  train.jsonl: processed 40400/167850
+  train.jsonl: processed 40600/167850
+  train.jsonl: processed 40800/167850
+  train.jsonl: processed 41000/167850
+  train.jsonl: processed 41200/167850
+  train.jsonl: processed 41400/167850
+  train.jsonl: processed 41600/167850
+  train.jsonl: processed 41800/167850
+  train.jsonl: processed 42000/167850
+  train.jsonl: processed 42200/167850
+  train.jsonl: processed 42400/167850
+  train.jsonl: processed 42600/167850
+  train.jsonl: processed 42800/167850
+  train.jsonl: processed 43000/167850
+  train.jsonl: processed 43200/167850
+  train.jsonl: processed 43400/167850
+  train.jsonl: processed 43600/167850
+  train.jsonl: processed 43800/167850
+  train.jsonl: processed 44000/167850
+  train.jsonl: processed 44200/167850
+  train.jsonl: processed 44400/167850
+  train.jsonl: processed 44600/167850
+  train.jsonl: processed 44800/167850
+  train.jsonl: processed 45000/167850
+  train.jsonl: processed 45200/167850
+  train.jsonl: processed 45400/167850
+  train.jsonl: processed 45600/167850
+  train.jsonl: processed 45800/167850
+  train.jsonl: processed 46000/167850
+  train.jsonl: processed 46200/167850
+  train.jsonl: processed 46400/167850
+  train.jsonl: processed 46600/167850
+  train.jsonl: processed 46800/167850
+  train.jsonl: processed 47000/167850
+  train.jsonl: processed 47200/167850
+  train.jsonl: processed 47400/167850
+  train.jsonl: processed 47600/167850
+  train.jsonl: processed 47800/167850
+  train.jsonl: processed 48000/167850
+  train.jsonl: processed 48200/167850
+  train.jsonl: processed 48400/167850
+  train.jsonl: processed 48600/167850
+  train.jsonl: processed 48800/167850
+  train.jsonl: processed 49000/167850
+  train.jsonl: processed 49200/167850
+  train.jsonl: processed 49400/167850
+  train.jsonl: processed 49600/167850
+  train.jsonl: processed 49800/167850
+  train.jsonl: processed 50000/167850
+  train.jsonl: processed 50200/167850
+  train.jsonl: processed 50400/167850
+  train.jsonl: processed 50600/167850
+  train.jsonl: processed 50800/167850
+  train.jsonl: processed 51000/167850
+  train.jsonl: processed 51200/167850
+  train.jsonl: processed 51400/167850
+  train.jsonl: processed 51600/167850
+  train.jsonl: processed 51800/167850
+  train.jsonl: processed 52000/167850
+  train.jsonl: processed 52200/167850
+  train.jsonl: processed 52400/167850
+  train.jsonl: processed 52600/167850
+  train.jsonl: processed 52800/167850
+  train.jsonl: processed 53000/167850
+  train.jsonl: processed 53200/167850
+  train.jsonl: processed 53400/167850
+  train.jsonl: processed 53600/167850
+  train.jsonl: processed 53800/167850
+  train.jsonl: processed 54000/167850
+  train.jsonl: processed 54200/167850
+  train.jsonl: processed 54400/167850
+  train.jsonl: processed 54600/167850
+  train.jsonl: processed 54800/167850
+  train.jsonl: processed 55000/167850
+  train.jsonl: processed 55200/167850
+  train.jsonl: processed 55400/167850
+  train.jsonl: processed 55600/167850
+  train.jsonl: processed 55800/167850
+  train.jsonl: processed 56000/167850
+  train.jsonl: processed 56200/167850
+  train.jsonl: processed 56400/167850
+  train.jsonl: processed 56600/167850
+  train.jsonl: processed 56800/167850
+  train.jsonl: processed 57000/167850
+  train.jsonl: processed 57200/167850
+  train.jsonl: processed 57400/167850
+  train.jsonl: processed 57600/167850
+  train.jsonl: processed 57800/167850
+  train.jsonl: processed 58000/167850
+  train.jsonl: processed 58200/167850
+  train.jsonl: processed 58400/167850
+  train.jsonl: processed 58600/167850
+  train.jsonl: processed 58800/167850
+  train.jsonl: processed 59000/167850
+  train.jsonl: processed 59200/167850
+  train.jsonl: processed 59400/167850
+  train.jsonl: processed 59600/167850
+  train.jsonl: processed 59800/167850
+  train.jsonl: processed 60000/167850
+  train.jsonl: processed 60200/167850
+  train.jsonl: processed 60400/167850
+  train.jsonl: processed 60600/167850
+  train.jsonl: processed 60800/167850
+  train.jsonl: processed 61000/167850
+  train.jsonl: processed 61200/167850
+  train.jsonl: processed 61400/167850
+  train.jsonl: processed 61600/167850
+  train.jsonl: processed 61800/167850
+  train.jsonl: processed 62000/167850
+  train.jsonl: processed 62200/167850
+  train.jsonl: processed 62400/167850
+  train.jsonl: processed 62600/167850
+  train.jsonl: processed 62800/167850
+  train.jsonl: processed 63000/167850
+  train.jsonl: processed 63200/167850
+  train.jsonl: processed 63400/167850
+  train.jsonl: processed 63600/167850
+  train.jsonl: processed 63800/167850
+  train.jsonl: processed 64000/167850
+  train.jsonl: processed 64200/167850
+  train.jsonl: processed 64400/167850
+  train.jsonl: processed 64600/167850
+  train.jsonl: processed 64800/167850
+  train.jsonl: processed 65000/167850
+  train.jsonl: processed 65200/167850
+  train.jsonl: processed 65400/167850
+  train.jsonl: processed 65600/167850
+  train.jsonl: processed 65800/167850
+  train.jsonl: processed 66000/167850
+  train.jsonl: processed 66200/167850
+  train.jsonl: processed 66400/167850
+  train.jsonl: processed 66600/167850
+  train.jsonl: processed 66800/167850
+  train.jsonl: processed 67000/167850
+  train.jsonl: processed 67200/167850
+  train.jsonl: processed 67400/167850
+  train.jsonl: processed 67600/167850
+  train.jsonl: processed 67800/167850
+  train.jsonl: processed 68000/167850
+  train.jsonl: processed 68200/167850
+  train.jsonl: processed 68400/167850
+  train.jsonl: processed 68600/167850
+  train.jsonl: processed 68800/167850
+  train.jsonl: processed 69000/167850
+  train.jsonl: processed 69200/167850
+  train.jsonl: processed 69400/167850
+  train.jsonl: processed 69600/167850
+  train.jsonl: processed 69800/167850
+  train.jsonl: processed 70000/167850
+  train.jsonl: processed 70200/167850
+  train.jsonl: processed 70400/167850
+  train.jsonl: processed 70600/167850
+  train.jsonl: processed 70800/167850
+  train.jsonl: processed 71000/167850
+  train.jsonl: processed 71200/167850
+  train.jsonl: processed 71400/167850
+  train.jsonl: processed 71600/167850
+  train.jsonl: processed 71800/167850
+  train.jsonl: processed 72000/167850
+  train.jsonl: processed 72200/167850
+  train.jsonl: processed 72400/167850
+  train.jsonl: processed 72600/167850
+  train.jsonl: processed 72800/167850
+  train.jsonl: processed 73000/167850
+  train.jsonl: processed 73200/167850
+  train.jsonl: processed 73400/167850
+  train.jsonl: processed 73600/167850
+  train.jsonl: processed 73800/167850
+  train.jsonl: processed 74000/167850
+  train.jsonl: processed 74200/167850
+  train.jsonl: processed 74400/167850
+  train.jsonl: processed 74600/167850
+  train.jsonl: processed 74800/167850
+  train.jsonl: processed 75000/167850
+  train.jsonl: processed 75200/167850
+  train.jsonl: processed 75400/167850
+  train.jsonl: processed 75600/167850
+  train.jsonl: processed 75800/167850
+  train.jsonl: processed 76000/167850
+  train.jsonl: processed 76200/167850
+  train.jsonl: processed 76400/167850
+  train.jsonl: processed 76600/167850
+  train.jsonl: processed 76800/167850
+  train.jsonl: processed 77000/167850
+  train.jsonl: processed 77200/167850
+  train.jsonl: processed 77400/167850
+  train.jsonl: processed 77600/167850
+  train.jsonl: processed 77800/167850
+  train.jsonl: processed 78000/167850
+  train.jsonl: processed 78200/167850
+  train.jsonl: processed 78400/167850
+  train.jsonl: processed 78600/167850
+  train.jsonl: processed 78800/167850
+  train.jsonl: processed 79000/167850
+  train.jsonl: processed 79200/167850
+  train.jsonl: processed 79400/167850
+  train.jsonl: processed 79600/167850
+  train.jsonl: processed 79800/167850
+  train.jsonl: processed 80000/167850
+  train.jsonl: processed 80200/167850
+  train.jsonl: processed 80400/167850
+  train.jsonl: processed 80600/167850
+  train.jsonl: processed 80800/167850
+  train.jsonl: processed 81000/167850
+  train.jsonl: processed 81200/167850
+  train.jsonl: processed 81400/167850
+  train.jsonl: processed 81600/167850
+  train.jsonl: processed 81800/167850
+  train.jsonl: processed 82000/167850
+  train.jsonl: processed 82200/167850
+  train.jsonl: processed 82400/167850
+  train.jsonl: processed 82600/167850
+  train.jsonl: processed 82800/167850
+  train.jsonl: processed 83000/167850
+  train.jsonl: processed 83200/167850
+  train.jsonl: processed 83400/167850
+  train.jsonl: processed 83600/167850
+  train.jsonl: processed 83800/167850
+  train.jsonl: processed 84000/167850
+  train.jsonl: processed 84200/167850
+  train.jsonl: processed 84400/167850
+  train.jsonl: processed 84600/167850
+  train.jsonl: processed 84800/167850
+  train.jsonl: processed 85000/167850
+  train.jsonl: processed 85200/167850
+  train.jsonl: processed 85400/167850
+  train.jsonl: processed 85600/167850
+  train.jsonl: processed 85800/167850
+  train.jsonl: processed 86000/167850
+  train.jsonl: processed 86200/167850
+  train.jsonl: processed 86400/167850
+  train.jsonl: processed 86600/167850
+  train.jsonl: processed 86800/167850
+  train.jsonl: processed 87000/167850
+  train.jsonl: processed 87200/167850
+  train.jsonl: processed 87400/167850
+  train.jsonl: processed 87600/167850
+  train.jsonl: processed 87800/167850
+  train.jsonl: processed 88000/167850
+  train.jsonl: processed 88200/167850
+  train.jsonl: processed 88400/167850
+  train.jsonl: processed 88600/167850
+  train.jsonl: processed 88800/167850
+  train.jsonl: processed 89000/167850
+  train.jsonl: processed 89200/167850
+  train.jsonl: processed 89400/167850
+  train.jsonl: processed 89600/167850
+  train.jsonl: processed 89800/167850
+  train.jsonl: processed 90000/167850
+  train.jsonl: processed 90200/167850
+  train.jsonl: processed 90400/167850
+  train.jsonl: processed 90600/167850
+  train.jsonl: processed 90800/167850
+  train.jsonl: processed 91000/167850
+  train.jsonl: processed 91200/167850
+  train.jsonl: processed 91400/167850
+  train.jsonl: processed 91600/167850
+  train.jsonl: processed 91800/167850
+  train.jsonl: processed 92000/167850
+  train.jsonl: processed 92200/167850
+  train.jsonl: processed 92400/167850
+  train.jsonl: processed 92600/167850
+  train.jsonl: processed 92800/167850
+  train.jsonl: processed 93000/167850
+  train.jsonl: processed 93200/167850
+  train.jsonl: processed 93400/167850
+  train.jsonl: processed 93600/167850
+  train.jsonl: processed 93800/167850
+  train.jsonl: processed 94000/167850
+  train.jsonl: processed 94200/167850
+  train.jsonl: processed 94400/167850
+  train.jsonl: processed 94600/167850
+  train.jsonl: processed 94800/167850
+  train.jsonl: processed 95000/167850
+  train.jsonl: processed 95200/167850
+  train.jsonl: processed 95400/167850
+  train.jsonl: processed 95600/167850
+  train.jsonl: processed 95800/167850
+  train.jsonl: processed 96000/167850
+  train.jsonl: processed 96200/167850
+  train.jsonl: processed 96400/167850
+  train.jsonl: processed 96600/167850
+  train.jsonl: processed 96800/167850
+  train.jsonl: processed 97000/167850
+  train.jsonl: processed 97200/167850
+  train.jsonl: processed 97400/167850
+  train.jsonl: processed 97600/167850
+  train.jsonl: processed 97800/167850
+  train.jsonl: processed 98000/167850
+  train.jsonl: processed 98200/167850
+  train.jsonl: processed 98400/167850
+  train.jsonl: processed 98600/167850
+  train.jsonl: processed 98800/167850
+  train.jsonl: processed 99000/167850
+  train.jsonl: processed 99200/167850
+  train.jsonl: processed 99400/167850
+  train.jsonl: processed 99600/167850
+  train.jsonl: processed 99800/167850
+  train.jsonl: processed 100000/167850
+  train.jsonl: processed 100200/167850
+  train.jsonl: processed 100400/167850
+  train.jsonl: processed 100600/167850
+  train.jsonl: processed 100800/167850
+  train.jsonl: processed 101000/167850
+  train.jsonl: processed 101200/167850
+  train.jsonl: processed 101400/167850
+  train.jsonl: processed 101600/167850
+  train.jsonl: processed 101800/167850
+  train.jsonl: processed 102000/167850
+  train.jsonl: processed 102200/167850
+  train.jsonl: processed 102400/167850
+  train.jsonl: processed 102600/167850
+  train.jsonl: processed 102800/167850
+  train.jsonl: processed 103000/167850
+  train.jsonl: processed 103200/167850
+  train.jsonl: processed 103400/167850
+  train.jsonl: processed 103600/167850
+  train.jsonl: processed 103800/167850
+  train.jsonl: processed 104000/167850
+  train.jsonl: processed 104200/167850
+  train.jsonl: processed 104400/167850
+  train.jsonl: processed 104600/167850
+  train.jsonl: processed 104800/167850
+  train.jsonl: processed 105000/167850
+  train.jsonl: processed 105200/167850
+  train.jsonl: processed 105400/167850
+  train.jsonl: processed 105600/167850
+  train.jsonl: processed 105800/167850
+  train.jsonl: processed 106000/167850
+  train.jsonl: processed 106200/167850
+  train.jsonl: processed 106400/167850
+  train.jsonl: processed 106600/167850
+  train.jsonl: processed 106800/167850
+  train.jsonl: processed 107000/167850
+  train.jsonl: processed 107200/167850
+  train.jsonl: processed 107400/167850
+  train.jsonl: processed 107600/167850
+  train.jsonl: processed 107800/167850
+  train.jsonl: processed 108000/167850
+  train.jsonl: processed 108200/167850
+  train.jsonl: processed 108400/167850
+  train.jsonl: processed 108600/167850
+  train.jsonl: processed 108800/167850
+  train.jsonl: processed 109000/167850
+  train.jsonl: processed 109200/167850
+  train.jsonl: processed 109400/167850
+  train.jsonl: processed 109600/167850
+  train.jsonl: processed 109800/167850
+  train.jsonl: processed 110000/167850
+  train.jsonl: processed 110200/167850
+  train.jsonl: processed 110400/167850
+  train.jsonl: processed 110600/167850
+  train.jsonl: processed 110800/167850
+  train.jsonl: processed 111000/167850
+  train.jsonl: processed 111200/167850
+  train.jsonl: processed 111400/167850
+  train.jsonl: processed 111600/167850
+  train.jsonl: processed 111800/167850
+  train.jsonl: processed 112000/167850
+  train.jsonl: processed 112200/167850
+  train.jsonl: processed 112400/167850
+  train.jsonl: processed 112600/167850
+  train.jsonl: processed 112800/167850
+  train.jsonl: processed 113000/167850
+  train.jsonl: processed 113200/167850
+  train.jsonl: processed 113400/167850
+  train.jsonl: processed 113600/167850
+  train.jsonl: processed 113800/167850
+  train.jsonl: processed 114000/167850
+  train.jsonl: processed 114200/167850
+  train.jsonl: processed 114400/167850
+  train.jsonl: processed 114600/167850
+  train.jsonl: processed 114800/167850
+  train.jsonl: processed 115000/167850
+  train.jsonl: processed 115200/167850
+  train.jsonl: processed 115400/167850
+  train.jsonl: processed 115600/167850
+  train.jsonl: processed 115800/167850
+  train.jsonl: processed 116000/167850
+  train.jsonl: processed 116200/167850
+  train.jsonl: processed 116400/167850
+  train.jsonl: processed 116600/167850
+  train.jsonl: processed 116800/167850
+  train.jsonl: processed 117000/167850
+  train.jsonl: processed 117200/167850
+  train.jsonl: processed 117400/167850
+  train.jsonl: processed 117600/167850
+  train.jsonl: processed 117800/167850
+  train.jsonl: processed 118000/167850
+  train.jsonl: processed 118200/167850
+  train.jsonl: processed 118400/167850
+  train.jsonl: processed 118600/167850
+  train.jsonl: processed 118800/167850
+  train.jsonl: processed 119000/167850
+  train.jsonl: processed 119200/167850
+  train.jsonl: processed 119400/167850
+  train.jsonl: processed 119600/167850
+  train.jsonl: processed 119800/167850
+  train.jsonl: processed 120000/167850
+  train.jsonl: processed 120200/167850
+  train.jsonl: processed 120400/167850
+  train.jsonl: processed 120600/167850
+  train.jsonl: processed 120800/167850
+  train.jsonl: processed 121000/167850
+  train.jsonl: processed 121200/167850
+  train.jsonl: processed 121400/167850
+  train.jsonl: processed 121600/167850
+  train.jsonl: processed 121800/167850
+  train.jsonl: processed 122000/167850
+  train.jsonl: processed 122200/167850
+  train.jsonl: processed 122400/167850
+  train.jsonl: processed 122600/167850
+  train.jsonl: processed 122800/167850
+  train.jsonl: processed 123000/167850
+  train.jsonl: processed 123200/167850
+  train.jsonl: processed 123400/167850
+  train.jsonl: processed 123600/167850
+  train.jsonl: processed 123800/167850
+  train.jsonl: processed 124000/167850
+  train.jsonl: processed 124200/167850
+  train.jsonl: processed 124400/167850
+  train.jsonl: processed 124600/167850
+  train.jsonl: processed 124800/167850
+  train.jsonl: processed 125000/167850
+  train.jsonl: processed 125200/167850
+  train.jsonl: processed 125400/167850
+  train.jsonl: processed 125600/167850
+  train.jsonl: processed 125800/167850
+  train.jsonl: processed 126000/167850
+  train.jsonl: processed 126200/167850
+  train.jsonl: processed 126400/167850
+  train.jsonl: processed 126600/167850
+  train.jsonl: processed 126800/167850
+  train.jsonl: processed 127000/167850
+  train.jsonl: processed 127200/167850
+  train.jsonl: processed 127400/167850
+  train.jsonl: processed 127600/167850
+  train.jsonl: processed 127800/167850
+  train.jsonl: processed 128000/167850
+  train.jsonl: processed 128200/167850
+  train.jsonl: processed 128400/167850
+  train.jsonl: processed 128600/167850
+  train.jsonl: processed 128800/167850
+  train.jsonl: processed 129000/167850
+  train.jsonl: processed 129200/167850
+  train.jsonl: processed 129400/167850
+  train.jsonl: processed 129600/167850
+  train.jsonl: processed 129800/167850
+  train.jsonl: processed 130000/167850
+  train.jsonl: processed 130200/167850
+  train.jsonl: processed 130400/167850
+  train.jsonl: processed 130600/167850
+  train.jsonl: processed 130800/167850
+  train.jsonl: processed 131000/167850
+  train.jsonl: processed 131200/167850
+  train.jsonl: processed 131400/167850
+  train.jsonl: processed 131600/167850
+  train.jsonl: processed 131800/167850
+  train.jsonl: processed 132000/167850
+  train.jsonl: processed 132200/167850
+  train.jsonl: processed 132400/167850
+  train.jsonl: processed 132600/167850
+  train.jsonl: processed 132800/167850
+  train.jsonl: processed 133000/167850
+  train.jsonl: processed 133200/167850
+  train.jsonl: processed 133400/167850
+  train.jsonl: processed 133600/167850
+  train.jsonl: processed 133800/167850
+  train.jsonl: processed 134000/167850
+  train.jsonl: processed 134200/167850
+  train.jsonl: processed 134400/167850
+  train.jsonl: processed 134600/167850
+  train.jsonl: processed 134800/167850
+  train.jsonl: processed 135000/167850
+  train.jsonl: processed 135200/167850
+  train.jsonl: processed 135400/167850
+  train.jsonl: processed 135600/167850
+  train.jsonl: processed 135800/167850
+  train.jsonl: processed 136000/167850
+  train.jsonl: processed 136200/167850
+  train.jsonl: processed 136400/167850
+  train.jsonl: processed 136600/167850
+  train.jsonl: processed 136800/167850
+  train.jsonl: processed 137000/167850
+  train.jsonl: processed 137200/167850
+  train.jsonl: processed 137400/167850
+  train.jsonl: processed 137600/167850
+  train.jsonl: processed 137800/167850
+  train.jsonl: processed 138000/167850
+  train.jsonl: processed 138200/167850
+  train.jsonl: processed 138400/167850
+  train.jsonl: processed 138600/167850
+  train.jsonl: processed 138800/167850
+  train.jsonl: processed 139000/167850
+  train.jsonl: processed 139200/167850
+  train.jsonl: processed 139400/167850
+  train.jsonl: processed 139600/167850
+  train.jsonl: processed 139800/167850
+  train.jsonl: processed 140000/167850
+  train.jsonl: processed 140200/167850
+  train.jsonl: processed 140400/167850
+  train.jsonl: processed 140600/167850
+  train.jsonl: processed 140800/167850
+  train.jsonl: processed 141000/167850
+  train.jsonl: processed 141200/167850
+  train.jsonl: processed 141400/167850
+  train.jsonl: processed 141600/167850
+  train.jsonl: processed 141800/167850
+  train.jsonl: processed 142000/167850
+  train.jsonl: processed 142200/167850
+  train.jsonl: processed 142400/167850
+  train.jsonl: processed 142600/167850
+  train.jsonl: processed 142800/167850
+  train.jsonl: processed 143000/167850
+  train.jsonl: processed 143200/167850
+  train.jsonl: processed 143400/167850
+  train.jsonl: processed 143600/167850
+  train.jsonl: processed 143800/167850
+  train.jsonl: processed 144000/167850
+  train.jsonl: processed 144200/167850
+  train.jsonl: processed 144400/167850
+  train.jsonl: processed 144600/167850
+  train.jsonl: processed 144800/167850
+  train.jsonl: processed 145000/167850
+  train.jsonl: processed 145200/167850
+  train.jsonl: processed 145400/167850
+  train.jsonl: processed 145600/167850
+  train.jsonl: processed 145800/167850
+  train.jsonl: processed 146000/167850
+  train.jsonl: processed 146200/167850
+  train.jsonl: processed 146400/167850
+  train.jsonl: processed 146600/167850
+  train.jsonl: processed 146800/167850
+  train.jsonl: processed 147000/167850
+  train.jsonl: processed 147200/167850
+  train.jsonl: processed 147400/167850
+  train.jsonl: processed 147600/167850
+  train.jsonl: processed 147800/167850
+  train.jsonl: processed 148000/167850
+  train.jsonl: processed 148200/167850
+  train.jsonl: processed 148400/167850
+  train.jsonl: processed 148600/167850
+  train.jsonl: processed 148800/167850
+  train.jsonl: processed 149000/167850
+  train.jsonl: processed 149200/167850
+  train.jsonl: processed 149400/167850
+  train.jsonl: processed 149600/167850
+  train.jsonl: processed 149800/167850
+  train.jsonl: processed 150000/167850
+  train.jsonl: processed 150200/167850
+  train.jsonl: processed 150400/167850
+  train.jsonl: processed 150600/167850
+  train.jsonl: processed 150800/167850
+  train.jsonl: processed 151000/167850
+  train.jsonl: processed 151200/167850
+  train.jsonl: processed 151400/167850
+  train.jsonl: processed 151600/167850
+  train.jsonl: processed 151800/167850
+  train.jsonl: processed 152000/167850
+  train.jsonl: processed 152200/167850
+  train.jsonl: processed 152400/167850
+  train.jsonl: processed 152600/167850
+  train.jsonl: processed 152800/167850
+  train.jsonl: processed 153000/167850
+  train.jsonl: processed 153200/167850
+  train.jsonl: processed 153400/167850
+  train.jsonl: processed 153600/167850
+  train.jsonl: processed 153800/167850
+  train.jsonl: processed 154000/167850
+  train.jsonl: processed 154200/167850
+  train.jsonl: processed 154400/167850
+  train.jsonl: processed 154600/167850
+  train.jsonl: processed 154800/167850
+  train.jsonl: processed 155000/167850
+  train.jsonl: processed 155200/167850
+  train.jsonl: processed 155400/167850
+  train.jsonl: processed 155600/167850
+  train.jsonl: processed 155800/167850
+  train.jsonl: processed 156000/167850
+  train.jsonl: processed 156200/167850
+  train.jsonl: processed 156400/167850
+  train.jsonl: processed 156600/167850
+  train.jsonl: processed 156800/167850
+  train.jsonl: processed 157000/167850
+  train.jsonl: processed 157200/167850
+  train.jsonl: processed 157400/167850
+  train.jsonl: processed 157600/167850
+  train.jsonl: processed 157800/167850
+  train.jsonl: processed 158000/167850
+  train.jsonl: processed 158200/167850
+  train.jsonl: processed 158400/167850
+  train.jsonl: processed 158600/167850
+  train.jsonl: processed 158800/167850
+  train.jsonl: processed 159000/167850
+  train.jsonl: processed 159200/167850
+  train.jsonl: processed 159400/167850
+  train.jsonl: processed 159600/167850
+  train.jsonl: processed 159800/167850
+  train.jsonl: processed 160000/167850
+  train.jsonl: processed 160200/167850
+  train.jsonl: processed 160400/167850
+  train.jsonl: processed 160600/167850
+  train.jsonl: processed 160800/167850
+  train.jsonl: processed 161000/167850
+  train.jsonl: processed 161200/167850
+  train.jsonl: processed 161400/167850
+  train.jsonl: processed 161600/167850
+  train.jsonl: processed 161800/167850
+  train.jsonl: processed 162000/167850
+  train.jsonl: processed 162200/167850
+  train.jsonl: processed 162400/167850
+  train.jsonl: processed 162600/167850
+  train.jsonl: processed 162800/167850
+  train.jsonl: processed 163000/167850
+  train.jsonl: processed 163200/167850
+  train.jsonl: processed 163400/167850
+  train.jsonl: processed 163600/167850
+  train.jsonl: processed 163800/167850
+  train.jsonl: processed 164000/167850
+  train.jsonl: processed 164200/167850
+  train.jsonl: processed 164400/167850
+  train.jsonl: processed 164600/167850
+  train.jsonl: processed 164800/167850
+  train.jsonl: processed 165000/167850
+  train.jsonl: processed 165200/167850
+  train.jsonl: processed 165400/167850
+  train.jsonl: processed 165600/167850
+  train.jsonl: processed 165800/167850
+  train.jsonl: processed 166000/167850
+  train.jsonl: processed 166200/167850
+  train.jsonl: processed 166400/167850
+  train.jsonl: processed 166600/167850
+  train.jsonl: processed 166800/167850
+  train.jsonl: processed 167000/167850
+  train.jsonl: processed 167200/167850
+  train.jsonl: processed 167400/167850
+  train.jsonl: processed 167600/167850
+  train.jsonl: processed 167800/167850
+  train.jsonl: processed 167850/167850
+=== train with_context ===
+[with_context] device=mps
+[with_context] using 5000/21722 dev pairs for early stop
+[with_context] epoch 1 batch 1/2623 loss=0.9997
+[with_context] epoch 1 batch 100/2623 loss=0.9045
+[with_context] epoch 1 batch 200/2623 loss=0.8833
+[with_context] epoch 1 batch 300/2623 loss=0.8747
+[with_context] epoch 1 batch 400/2623 loss=0.8656
+[with_context] epoch 1 batch 500/2623 loss=0.8602
+[with_context] epoch 1 batch 600/2623 loss=0.8540
+[with_context] epoch 1 batch 700/2623 loss=0.8505
+[with_context] epoch 1 batch 800/2623 loss=0.8470
+[with_context] epoch 1 batch 900/2623 loss=0.8440
+[with_context] epoch 1 batch 1000/2623 loss=0.8415
+[with_context] epoch 1 batch 1100/2623 loss=0.8385
+[with_context] epoch 1 batch 1200/2623 loss=0.8346
+[with_context] epoch 1 batch 1300/2623 loss=0.8332
+[with_context] epoch 1 batch 1400/2623 loss=0.8315
+[with_context] epoch 1 batch 1500/2623 loss=0.8297
+[with_context] epoch 1 batch 1600/2623 loss=0.8289
+[with_context] epoch 1 batch 1700/2623 loss=0.8270
+[with_context] epoch 1 batch 1800/2623 loss=0.8252
+[with_context] epoch 1 batch 1900/2623 loss=0.8237
+[with_context] epoch 1 batch 2000/2623 loss=0.8223
+[with_context] epoch 1 batch 2100/2623 loss=0.8212
+[with_context] epoch 1 batch 2200/2623 loss=0.8198
+[with_context] epoch 1 batch 2300/2623 loss=0.8180
+[with_context] epoch 1 batch 2400/2623 loss=0.8171
+[with_context] epoch 1 batch 2500/2623 loss=0.8161
+[with_context] epoch 1 batch 2600/2623 loss=0.8150
+[with_context] epoch 1 batch 2623/2623 loss=0.8148
+[with_context] epoch 1 evaluating on dev...
+[with_context] epoch 1 wall=408.5s
+[with_context] epoch 1/6 train_loss=0.8148 dev_acc=0.6566
+[with_context] epoch 2 batch 1/2623 loss=0.9016
+[with_context] epoch 2 batch 100/2623 loss=0.7595
+[with_context] epoch 2 batch 200/2623 loss=0.7618
+[with_context] epoch 2 batch 300/2623 loss=0.7655
+[with_context] epoch 2 batch 400/2623 loss=0.7683
+[with_context] epoch 2 batch 500/2623 loss=0.7664
+[with_context] epoch 2 batch 600/2623 loss=0.7656
+[with_context] epoch 2 batch 700/2623 loss=0.7633
+[with_context] epoch 2 batch 800/2623 loss=0.7633
+[with_context] epoch 2 batch 900/2623 loss=0.7648
+[with_context] epoch 2 batch 1000/2623 loss=0.7643
+[with_context] epoch 2 batch 1100/2623 loss=0.7629
+[with_context] epoch 2 batch 1200/2623 loss=0.7623
+[with_context] epoch 2 batch 1300/2623 loss=0.7624
+[with_context] epoch 2 batch 1400/2623 loss=0.7621
+[with_context] epoch 2 batch 1500/2623 loss=0.7620
+[with_context] epoch 2 batch 1600/2623 loss=0.7623
+[with_context] epoch 2 batch 1700/2623 loss=0.7622
+[with_context] epoch 2 batch 1800/2623 loss=0.7624
+[with_context] epoch 2 batch 1900/2623 loss=0.7617
+[with_context] epoch 2 batch 2000/2623 loss=0.7622
+[with_context] epoch 2 batch 2100/2623 loss=0.7622
+[with_context] epoch 2 batch 2200/2623 loss=0.7617
+[with_context] epoch 2 batch 2300/2623 loss=0.7614
+[with_context] epoch 2 batch 2400/2623 loss=0.7616
+[with_context] epoch 2 batch 2500/2623 loss=0.7614
+[with_context] epoch 2 batch 2600/2623 loss=0.7613
+[with_context] epoch 2 batch 2623/2623 loss=0.7611
+[with_context] epoch 2 evaluating on dev...
+[with_context] epoch 2 wall=408.6s
+[with_context] epoch 2/6 train_loss=0.7611 dev_acc=0.6586
+[with_context] epoch 3 batch 1/2623 loss=0.7474
+[with_context] epoch 3 batch 100/2623 loss=0.7045
+[with_context] epoch 3 batch 200/2623 loss=0.6987
+[with_context] epoch 3 batch 300/2623 loss=0.7033
+[with_context] epoch 3 batch 400/2623 loss=0.7041
+[with_context] epoch 3 batch 500/2623 loss=0.7051
+[with_context] epoch 3 batch 600/2623 loss=0.7063
+[with_context] epoch 3 batch 700/2623 loss=0.7057
+[with_context] epoch 3 batch 800/2623 loss=0.7035
+[with_context] epoch 3 batch 900/2623 loss=0.7048
+[with_context] epoch 3 batch 1000/2623 loss=0.7065
+[with_context] epoch 3 batch 1100/2623 loss=0.7077
+[with_context] epoch 3 batch 1200/2623 loss=0.7089
+[with_context] epoch 3 batch 1300/2623 loss=0.7091
+[with_context] epoch 3 batch 1400/2623 loss=0.7100
+[with_context] epoch 3 batch 1500/2623 loss=0.7099
+[with_context] epoch 3 batch 1600/2623 loss=0.7107
+[with_context] epoch 3 batch 1700/2623 loss=0.7105
+[with_context] epoch 3 batch 1800/2623 loss=0.7106
+[with_context] epoch 3 batch 1900/2623 loss=0.7103
+[with_context] epoch 3 batch 2000/2623 loss=0.7109
+[with_context] epoch 3 batch 2100/2623 loss=0.7112
+[with_context] epoch 3 batch 2200/2623 loss=0.7119
+[with_context] epoch 3 batch 2300/2623 loss=0.7115
+[with_context] epoch 3 batch 2400/2623 loss=0.7118
+[with_context] epoch 3 batch 2500/2623 loss=0.7124
+[with_context] epoch 3 batch 2600/2623 loss=0.7126
+[with_context] epoch 3 batch 2623/2623 loss=0.7128
+[with_context] epoch 3 evaluating on dev...
+[with_context] epoch 3 wall=406.5s
+[with_context] epoch 3/6 train_loss=0.7128 dev_acc=0.6502
+[with_context] epoch 4 batch 1/2623 loss=0.5244
+[with_context] epoch 4 batch 100/2623 loss=0.6584
+[with_context] epoch 4 batch 200/2623 loss=0.6538
+[with_context] epoch 4 batch 300/2623 loss=0.6581
+[with_context] epoch 4 batch 400/2623 loss=0.6600
+[with_context] epoch 4 batch 500/2623 loss=0.6623
+[with_context] epoch 4 batch 600/2623 loss=0.6621
+[with_context] epoch 4 batch 700/2623 loss=0.6644
+[with_context] epoch 4 batch 800/2623 loss=0.6667
+[with_context] epoch 4 batch 900/2623 loss=0.6681
+[with_context] epoch 4 batch 1000/2623 loss=0.6675
+[with_context] epoch 4 batch 1100/2623 loss=0.6674
+[with_context] epoch 4 batch 1200/2623 loss=0.6676
+[with_context] epoch 4 batch 1300/2623 loss=0.6684
+[with_context] epoch 4 batch 1400/2623 loss=0.6686
+[with_context] epoch 4 batch 1500/2623 loss=0.6688
+[with_context] epoch 4 batch 1600/2623 loss=0.6699
+[with_context] epoch 4 batch 1700/2623 loss=0.6708
+[with_context] epoch 4 batch 1800/2623 loss=0.6710
+[with_context] epoch 4 batch 1900/2623 loss=0.6707
+[with_context] epoch 4 batch 2000/2623 loss=0.6711
+[with_context] epoch 4 batch 2100/2623 loss=0.6714
+[with_context] epoch 4 batch 2200/2623 loss=0.6717
+[with_context] epoch 4 batch 2300/2623 loss=0.6720
+[with_context] epoch 4 batch 2400/2623 loss=0.6726
+[with_context] epoch 4 batch 2500/2623 loss=0.6729
+[with_context] epoch 4 batch 2600/2623 loss=0.6741
+[with_context] epoch 4 batch 2623/2623 loss=0.6739
+[with_context] epoch 4 evaluating on dev...
+[with_context] epoch 4 wall=406.6s
+[with_context] epoch 4/6 train_loss=0.6739 dev_acc=0.6592
+[with_context] epoch 5 batch 1/2623 loss=0.5757
+[with_context] epoch 5 batch 100/2623 loss=0.6129
+[with_context] epoch 5 batch 200/2623 loss=0.6124
+[with_context] epoch 5 batch 300/2623 loss=0.6171
+[with_context] epoch 5 batch 400/2623 loss=0.6178
+[with_context] epoch 5 batch 500/2623 loss=0.6176
+[with_context] epoch 5 batch 600/2623 loss=0.6204
+[with_context] epoch 5 batch 700/2623 loss=0.6242
+[with_context] epoch 5 batch 800/2623 loss=0.6238
+[with_context] epoch 5 batch 900/2623 loss=0.6256
+[with_context] epoch 5 batch 1000/2623 loss=0.6269
+[with_context] epoch 5 batch 1100/2623 loss=0.6267
+[with_context] epoch 5 batch 1200/2623 loss=0.6276
+[with_context] epoch 5 batch 1300/2623 loss=0.6280
+[with_context] epoch 5 batch 1400/2623 loss=0.6281
+[with_context] epoch 5 batch 1500/2623 loss=0.6290
+[with_context] epoch 5 batch 1600/2623 loss=0.6295
+[with_context] epoch 5 batch 1700/2623 loss=0.6304
+[with_context] epoch 5 batch 1800/2623 loss=0.6308
+[with_context] epoch 5 batch 1900/2623 loss=0.6311
+[with_context] epoch 5 batch 2000/2623 loss=0.6318
+[with_context] epoch 5 batch 2100/2623 loss=0.6336
+[with_context] epoch 5 batch 2200/2623 loss=0.6330
+[with_context] epoch 5 batch 2300/2623 loss=0.6339
+[with_context] epoch 5 batch 2400/2623 loss=0.6344
+[with_context] epoch 5 batch 2500/2623 loss=0.6345
+[with_context] epoch 5 batch 2600/2623 loss=0.6352
+[with_context] epoch 5 batch 2623/2623 loss=0.6355
+[with_context] epoch 5 evaluating on dev...
+[with_context] epoch 5 wall=406.7s
+[with_context] epoch 5/6 train_loss=0.6355 dev_acc=0.6582
+[with_context] epoch 6 batch 1/2623 loss=0.5708
+[with_context] epoch 6 batch 100/2623 loss=0.5806
+[with_context] epoch 6 batch 200/2623 loss=0.5838
+[with_context] epoch 6 batch 300/2623 loss=0.5853
+[with_context] epoch 6 batch 400/2623 loss=0.5833
+[with_context] epoch 6 batch 500/2623 loss=0.5845
+[with_context] epoch 6 batch 600/2623 loss=0.5855
+[with_context] epoch 6 batch 700/2623 loss=0.5862
+[with_context] epoch 6 batch 800/2623 loss=0.5880
+[with_context] epoch 6 batch 900/2623 loss=0.5906
+[with_context] epoch 6 batch 1000/2623 loss=0.5920
+[with_context] epoch 6 batch 1100/2623 loss=0.5924
+[with_context] epoch 6 batch 1200/2623 loss=0.5924
+[with_context] epoch 6 batch 1300/2623 loss=0.5935
+[with_context] epoch 6 batch 1400/2623 loss=0.5946
+[with_context] epoch 6 batch 1500/2623 loss=0.5959
+[with_context] epoch 6 batch 1600/2623 loss=0.5974
+[with_context] epoch 6 batch 1700/2623 loss=0.5978
+[with_context] epoch 6 batch 1800/2623 loss=0.5985
+[with_context] epoch 6 batch 1900/2623 loss=0.5986
+[with_context] epoch 6 batch 2000/2623 loss=0.5999
+[with_context] epoch 6 batch 2100/2623 loss=0.6012
+[with_context] epoch 6 batch 2200/2623 loss=0.6017
+[with_context] epoch 6 batch 2300/2623 loss=0.6020
+[with_context] epoch 6 batch 2400/2623 loss=0.6026
+[with_context] epoch 6 batch 2500/2623 loss=0.6030
+[with_context] epoch 6 batch 2600/2623 loss=0.6036
+[with_context] epoch 6 batch 2623/2623 loss=0.6034
+[with_context] epoch 6 evaluating on dev...
+[with_context] epoch 6 wall=406.5s
+[with_context] epoch 6/6 train_loss=0.6034 dev_acc=0.6518
+[with_context] early stop at epoch 6
+=== eval ===
+{
+  "run_id": "2026-08-09_seed42_full",
+  "report": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42_full/summaries/report.md"
+}
+# Pairwise BiLSTM ranker (`2026-08-09_seed42_full`)
+
+Task: identify which of two adjacent revision-group versions is newer (wikiHowToImprove pairwise ranking).
+
+- Articles: **7571** (train/dev/test articles: 6056/757/758)
+- Seed: `42`
+- Max train pairs: `None`
+
+## Test accuracy
+
+| Mode | N | Correct | Accuracy |
+| --- | ---: | ---: | ---: |
+| with_context | 20371 | 13343 | 65.5% |
+
+## with_context by depth
+
+| Depth | n | Correct | Accuracy |
+| --- | ---: | ---: | ---: |
+| 1 | 16245 | 10762 | 66.2% |
+| 2 | 3200 | 2009 | 62.8% |
+| 3 | 696 | 436 | 62.6% |
+| 4 | 144 | 90 | 62.5% |
+| 5+ | 86 | 46 | 53.5% |
+
+## Paper reference (wikiHowToImprove Table 8)
+
+| Model | Accuracy |
+| --- | ---: |
+| Naive Bayes | 60.80% |
+| BiLSTM Classification | 67.31% |
+| BiLSTM Pairwise Ranking | 74.50% |
+
+

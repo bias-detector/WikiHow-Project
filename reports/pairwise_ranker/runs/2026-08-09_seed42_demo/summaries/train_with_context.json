@@ -1,0 +1,63 @@
+{
+  "mode": "with_context",
+  "device": "mps",
+  "vocab_size": 17457,
+  "n_train": 10000,
+  "n_dev": 5000,
+  "best_dev_accuracy": 0.6114,
+  "final_dev": {
+    "accuracy": 0.6114,
+    "correct": 3057,
+    "n": 5000,
+    "loss": 0.8485908539772034,
+    "by_depth": {
+      "1": {
+        "correct": 2544,
+        "n": 4114,
+        "accuracy": 0.6183762761302868
+      },
+      "2": {
+        "correct": 413,
+        "n": 724,
+        "accuracy": 0.5704419889502762
+      },
+      "3": {
+        "correct": 86,
+        "n": 141,
+        "accuracy": 0.6099290780141844
+      },
+      "4": {
+        "correct": 10,
+        "n": 16,
+        "accuracy": 0.625
+      },
+      "5+": {
+        "correct": 4,
+        "n": 5,
+        "accuracy": 0.8
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8857196089744568,
+      "dev_accuracy": 0.6114,
+      "dev_loss": 0.8485908539772034
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8198329934120179,
+      "dev_accuracy": 0.6046,
+      "dev_loss": 0.8468932593345642
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7708577600479126,
+      "dev_accuracy": 0.6064,
+      "dev_loss": 0.8533150547981262
+    }
+  ],
+  "seconds": 70.06412601470947,
+  "checkpoint": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42_demo/checkpoints/with_context.pt"
+}

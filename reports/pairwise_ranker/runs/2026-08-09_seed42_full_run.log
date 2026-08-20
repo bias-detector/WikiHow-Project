@@ -1,0 +1,228 @@
+=== build dataset ===
+=== train no_context ===
+[no_context] device=mps
+[no_context] using 5000/21722 dev pairs for early stop
+[no_context] epoch 1 batch 1/2623 loss=1.0002
+[no_context] epoch 1 batch 100/2623 loss=0.8972
+[no_context] epoch 1 batch 200/2623 loss=0.8860
+[no_context] epoch 1 batch 300/2623 loss=0.8795
+[no_context] epoch 1 batch 400/2623 loss=0.8691
+[no_context] epoch 1 batch 500/2623 loss=0.8623
+[no_context] epoch 1 batch 600/2623 loss=0.8547
+[no_context] epoch 1 batch 700/2623 loss=0.8499
+[no_context] epoch 1 batch 800/2623 loss=0.8467
+[no_context] epoch 1 batch 900/2623 loss=0.8446
+[no_context] epoch 1 batch 1000/2623 loss=0.8406
+[no_context] epoch 1 batch 1100/2623 loss=0.8363
+[no_context] epoch 1 batch 1200/2623 loss=0.8336
+[no_context] epoch 1 batch 1300/2623 loss=0.8307
+[no_context] epoch 1 batch 1400/2623 loss=0.8290
+[no_context] epoch 1 batch 1500/2623 loss=0.8274
+[no_context] epoch 1 batch 1600/2623 loss=0.8254
+[no_context] epoch 1 batch 1700/2623 loss=0.8241
+[no_context] epoch 1 batch 1800/2623 loss=0.8220
+[no_context] epoch 1 batch 1900/2623 loss=0.8208
+[no_context] epoch 1 batch 2000/2623 loss=0.8194
+[no_context] epoch 1 batch 2100/2623 loss=0.8187
+[no_context] epoch 1 batch 2200/2623 loss=0.8176
+[no_context] epoch 1 batch 2300/2623 loss=0.8168
+[no_context] epoch 1 batch 2400/2623 loss=0.8166
+[no_context] epoch 1 batch 2500/2623 loss=0.8167
+[no_context] epoch 1 batch 2600/2623 loss=0.8167
+[no_context] epoch 1 batch 2623/2623 loss=0.8167
+[no_context] epoch 1 evaluating on dev...
+[no_context] epoch 1 wall=405.7s
+[no_context] epoch 1/6 train_loss=0.8167 dev_acc=0.6314
+[no_context] epoch 2 batch 1/2623 loss=0.7355
+[no_context] epoch 2 batch 100/2623 loss=0.7825
+[no_context] epoch 2 batch 200/2623 loss=0.7847
+[no_context] epoch 2 batch 300/2623 loss=0.7813
+[no_context] epoch 2 batch 400/2623 loss=0.7796
+[no_context] epoch 2 batch 500/2623 loss=0.7769
+[no_context] epoch 2 batch 600/2623 loss=0.7783
+[no_context] epoch 2 batch 700/2623 loss=0.7782
+[no_context] epoch 2 batch 800/2623 loss=0.7777
+[no_context] epoch 2 batch 900/2623 loss=0.7785
+[no_context] epoch 2 batch 1000/2623 loss=0.7780
+[no_context] epoch 2 batch 1100/2623 loss=0.7787
+[no_context] epoch 2 batch 1200/2623 loss=0.7785
+[no_context] epoch 2 batch 1300/2623 loss=0.7784
+[no_context] epoch 2 batch 1400/2623 loss=0.7782
+[no_context] epoch 2 batch 1500/2623 loss=0.7784
+[no_context] epoch 2 batch 1600/2623 loss=0.7781
+[no_context] epoch 2 batch 1700/2623 loss=0.7779
+[no_context] epoch 2 batch 1800/2623 loss=0.7774
+[no_context] epoch 2 batch 1900/2623 loss=0.7767
+[no_context] epoch 2 batch 2000/2623 loss=0.7761
+[no_context] epoch 2 batch 2100/2623 loss=0.7764
+[no_context] epoch 2 batch 2200/2623 loss=0.7760
+[no_context] epoch 2 batch 2300/2623 loss=0.7762
+[no_context] epoch 2 batch 2400/2623 loss=0.7752
+[no_context] epoch 2 batch 2500/2623 loss=0.7751
+[no_context] epoch 2 batch 2600/2623 loss=0.7741
+[no_context] epoch 2 batch 2623/2623 loss=0.7737
+[no_context] epoch 2 evaluating on dev...
+[no_context] epoch 2 wall=404.3s
+[no_context] epoch 2/6 train_loss=0.7737 dev_acc=0.6378
+[no_context] epoch 3 batch 1/2623 loss=0.6650
+[no_context] epoch 3 batch 100/2623 loss=0.7290
+[no_context] epoch 3 batch 200/2623 loss=0.7246
+[no_context] epoch 3 batch 300/2623 loss=0.7287
+[no_context] epoch 3 batch 400/2623 loss=0.7307
+[no_context] epoch 3 batch 500/2623 loss=0.7333
+[no_context] epoch 3 batch 600/2623 loss=0.7367
+[no_context] epoch 3 batch 700/2623 loss=0.7348
+[no_context] epoch 3 batch 800/2623 loss=0.7370
+[no_context] epoch 3 batch 900/2623 loss=0.7359
+[no_context] epoch 3 batch 1000/2623 loss=0.7358
+[no_context] epoch 3 batch 1100/2623 loss=0.7356
+[no_context] epoch 3 batch 1200/2623 loss=0.7361
+[no_context] epoch 3 batch 1300/2623 loss=0.7364
+[no_context] epoch 3 batch 1400/2623 loss=0.7358
+[no_context] epoch 3 batch 1500/2623 loss=0.7357
+[no_context] epoch 3 batch 1600/2623 loss=0.7354
+[no_context] epoch 3 batch 1700/2623 loss=0.7350
+[no_context] epoch 3 batch 1800/2623 loss=0.7351
+[no_context] epoch 3 batch 1900/2623 loss=0.7356
+[no_context] epoch 3 batch 2000/2623 loss=0.7360
+[no_context] epoch 3 batch 2100/2623 loss=0.7355
+[no_context] epoch 3 batch 2200/2623 loss=0.7355
+[no_context] epoch 3 batch 2300/2623 loss=0.7358
+[no_context] epoch 3 batch 2400/2623 loss=0.7354
+[no_context] epoch 3 batch 2500/2623 loss=0.7354
+[no_context] epoch 3 batch 2600/2623 loss=0.7351
+[no_context] epoch 3 batch 2623/2623 loss=0.7350
+[no_context] epoch 3 evaluating on dev...
+[no_context] epoch 3 wall=403.9s
+[no_context] epoch 3/6 train_loss=0.7350 dev_acc=0.6436
+[no_context] epoch 4 batch 1/2623 loss=0.7361
+[no_context] epoch 4 batch 100/2623 loss=0.7055
+[no_context] epoch 4 batch 200/2623 loss=0.7007
+[no_context] epoch 4 batch 300/2623 loss=0.6996
+[no_context] epoch 4 batch 400/2623 loss=0.6982
+[no_context] epoch 4 batch 500/2623 loss=0.7008
+[no_context] epoch 4 batch 600/2623 loss=0.7012
+[no_context] epoch 4 batch 700/2623 loss=0.7000
+[no_context] epoch 4 batch 800/2623 loss=0.6988
+[no_context] epoch 4 batch 900/2623 loss=0.6998
+[no_context] epoch 4 batch 1000/2623 loss=0.7012
+[no_context] epoch 4 batch 1100/2623 loss=0.7000
+[no_context] epoch 4 batch 1200/2623 loss=0.6991
+[no_context] epoch 4 batch 1300/2623 loss=0.6998
+[no_context] epoch 4 batch 1400/2623 loss=0.6995
+[no_context] epoch 4 batch 1500/2623 loss=0.6999
+[no_context] epoch 4 batch 1600/2623 loss=0.7006
+[no_context] epoch 4 batch 1700/2623 loss=0.7010
+[no_context] epoch 4 batch 1800/2623 loss=0.7011
+[no_context] epoch 4 batch 1900/2623 loss=0.7019
+[no_context] epoch 4 batch 2000/2623 loss=0.7023
+[no_context] epoch 4 batch 2100/2623 loss=0.7030
+[no_context] epoch 4 batch 2200/2623 loss=0.7033
+[no_context] epoch 4 batch 2300/2623 loss=0.7032
+[no_context] epoch 4 batch 2400/2623 loss=0.7036
+[no_context] epoch 4 batch 2500/2623 loss=0.7041
+[no_context] epoch 4 batch 2600/2623 loss=0.7044
+[no_context] epoch 4 batch 2623/2623 loss=0.7046
+[no_context] epoch 4 evaluating on dev...
+[no_context] epoch 4 wall=408.0s
+[no_context] epoch 4/6 train_loss=0.7046 dev_acc=0.6398
+[no_context] epoch 5 batch 1/2623 loss=0.5673
+[no_context] epoch 5 batch 100/2623 loss=0.6831
+[no_context] epoch 5 batch 200/2623 loss=0.6745
+[no_context] epoch 5 batch 300/2623 loss=0.6708
+[no_context] epoch 5 batch 400/2623 loss=0.6732
+[no_context] epoch 5 batch 500/2623 loss=0.6727
+[no_context] epoch 5 batch 600/2623 loss=0.6736
+[no_context] epoch 5 batch 700/2623 loss=0.6732
+[no_context] epoch 5 batch 800/2623 loss=0.6756
+[no_context] epoch 5 batch 900/2623 loss=0.6759
+[no_context] epoch 5 batch 1000/2623 loss=0.6769
+[no_context] epoch 5 batch 1100/2623 loss=0.6766
+[no_context] epoch 5 batch 1200/2623 loss=0.6778
+[no_context] epoch 5 batch 1300/2623 loss=0.6785
+[no_context] epoch 5 batch 1400/2623 loss=0.6777
+[no_context] epoch 5 batch 1500/2623 loss=0.6777
+[no_context] epoch 5 batch 1600/2623 loss=0.6774
+[no_context] epoch 5 batch 1700/2623 loss=0.6773
+[no_context] epoch 5 batch 1800/2623 loss=0.6774
+[no_context] epoch 5 batch 1900/2623 loss=0.6778
+[no_context] epoch 5 batch 2000/2623 loss=0.6776
+[no_context] epoch 5 batch 2100/2623 loss=0.6783
+[no_context] epoch 5 batch 2200/2623 loss=0.6788
+[no_context] epoch 5 batch 2300/2623 loss=0.6792
+[no_context] epoch 5 batch 2400/2623 loss=0.6791
+[no_context] epoch 5 batch 2500/2623 loss=0.6794
+[no_context] epoch 5 batch 2600/2623 loss=0.6794
+[no_context] epoch 5 batch 2623/2623 loss=0.6793
+[no_context] epoch 5 evaluating on dev...
+[no_context] epoch 5 wall=410.9s
+[no_context] epoch 5/6 train_loss=0.6793 dev_acc=0.6450
+[no_context] epoch 6 batch 1/2623 loss=0.7868
+[no_context] epoch 6 batch 100/2623 loss=0.6524
+[no_context] epoch 6 batch 200/2623 loss=0.6446
+[no_context] epoch 6 batch 300/2623 loss=0.6442
+[no_context] epoch 6 batch 400/2623 loss=0.6425
+[no_context] epoch 6 batch 500/2623 loss=0.6435
+[no_context] epoch 6 batch 600/2623 loss=0.6442
+[no_context] epoch 6 batch 700/2623 loss=0.6444
+[no_context] epoch 6 batch 800/2623 loss=0.6460
+[no_context] epoch 6 batch 900/2623 loss=0.6467
+[no_context] epoch 6 batch 1000/2623 loss=0.6472
+[no_context] epoch 6 batch 1100/2623 loss=0.6474
+[no_context] epoch 6 batch 1200/2623 loss=0.6470
+[no_context] epoch 6 batch 1300/2623 loss=0.6484
+[no_context] epoch 6 batch 1400/2623 loss=0.6501
+[no_context] epoch 6 batch 1500/2623 loss=0.6499
+[no_context] epoch 6 batch 1600/2623 loss=0.6507
+[no_context] epoch 6 batch 1700/2623 loss=0.6508
+[no_context] epoch 6 batch 1800/2623 loss=0.6510
+[no_context] epoch 6 batch 1900/2623 loss=0.6522
+[no_context] epoch 6 batch 2000/2623 loss=0.6537
+[no_context] epoch 6 batch 2100/2623 loss=0.6545
+[no_context] epoch 6 batch 2200/2623 loss=0.6545
+[no_context] epoch 6 batch 2300/2623 loss=0.6548
+[no_context] epoch 6 batch 2400/2623 loss=0.6551
+[no_context] epoch 6 batch 2500/2623 loss=0.6559
+[no_context] epoch 6 batch 2600/2623 loss=0.6558
+[no_context] epoch 6 batch 2623/2623 loss=0.6562
+[no_context] epoch 6 evaluating on dev...
+[no_context] epoch 6 wall=411.1s
+[no_context] epoch 6/6 train_loss=0.6562 dev_acc=0.6482
+=== eval ===
+{
+  "run_id": "2026-08-09_seed42_full",
+  "report": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42_full/summaries/report.md"
+}
+# Pairwise BiLSTM ranker (`2026-08-09_seed42_full`)
+
+Task: identify which of two adjacent revision-group versions is newer (wikiHowToImprove pairwise ranking).
+
+- Articles: **7571** (train/dev/test articles: 6056/757/758)
+- Seed: `42`
+- Max train pairs: `None`
+
+## Test accuracy
+
+| Mode | N | Correct | Accuracy |
+| --- | ---: | ---: | ---: |
+| no_context | 20371 | 13107 | 64.3% |
+
+## no_context by depth
+
+| Depth | n | Correct | Accuracy |
+| --- | ---: | ---: | ---: |
+| 1 | 16245 | 10643 | 65.5% |
+| 2 | 3200 | 1947 | 60.8% |
+| 3 | 696 | 391 | 56.2% |
+| 4 | 144 | 84 | 58.3% |
+| 5+ | 86 | 42 | 48.8% |
+
+## Paper reference (wikiHowToImprove Table 8)
+
+| Model | Accuracy |
+| --- | ---: |
+| Naive Bayes | 60.80% |
+| BiLSTM Classification | 67.31% |
+| BiLSTM Pairwise Ranking | 74.50% |
+
+

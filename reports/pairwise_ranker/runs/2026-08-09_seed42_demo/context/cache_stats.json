@@ -1,0 +1,9 @@
+[
+  {
+    "split": "train",
+    "n_pairs": 10000,
+    "n_new": 10000,
+    "n_with_neighbors": 7196,
+    "out": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/pairwise_ranker/runs/2026-08-09_seed42_demo/context/train.jsonl"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "run_id": "2026-08-09_seed42",
+  "seed": 42,
+  "input_dir": "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/data/revision_groups",
+  "n_articles": 7571,
+  "n_articles_train": 6056,
+  "n_articles_dev": 757,
+  "n_articles_test": 758,
+  "n_pairs": {
+    "train": 40000,
+    "dev": 21722,
+    "test": 20371
+  },
+  "max_train_pairs": 40000
+}

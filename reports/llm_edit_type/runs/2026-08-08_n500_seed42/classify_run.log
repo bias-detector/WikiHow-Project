@@ -1,0 +1,182 @@
+
+=== Classifying mode=no_context model=llama3.2:1b run_id=2026-08-08_n500_seed42 ===
+  [no_context] 10/500 (1103764.21 pairs/sec, 0 new this run)
+  [no_context] 20/500 (2.46 pairs/sec, 10 new this run)
+  [no_context] 30/500 (1.61 pairs/sec, 20 new this run)
+  [no_context] 40/500 (1.30 pairs/sec, 30 new this run)
+  [no_context] 50/500 (1.21 pairs/sec, 40 new this run)
+  [no_context] 60/500 (1.20 pairs/sec, 50 new this run)
+  [no_context] 70/500 (1.18 pairs/sec, 60 new this run)
+  [no_context] 80/500 (1.16 pairs/sec, 70 new this run)
+  [no_context] 90/500 (1.13 pairs/sec, 80 new this run)
+  [no_context] 100/500 (1.12 pairs/sec, 90 new this run)
+  [no_context] 110/500 (1.14 pairs/sec, 100 new this run)
+  [no_context] 120/500 (1.04 pairs/sec, 110 new this run)
+  [no_context] 130/500 (1.00 pairs/sec, 120 new this run)
+  [no_context] 140/500 (0.99 pairs/sec, 130 new this run)
+  [no_context] 150/500 (0.99 pairs/sec, 140 new this run)
+  [no_context] 160/500 (1.00 pairs/sec, 150 new this run)
+  [no_context] 170/500 (1.00 pairs/sec, 160 new this run)
+  [no_context] 180/500 (1.00 pairs/sec, 170 new this run)
+  [no_context] 190/500 (1.01 pairs/sec, 180 new this run)
+  [no_context] 200/500 (1.01 pairs/sec, 190 new this run)
+  [no_context] 210/500 (1.00 pairs/sec, 200 new this run)
+  [no_context] 220/500 (1.00 pairs/sec, 210 new this run)
+  [no_context] 230/500 (1.00 pairs/sec, 220 new this run)
+  [no_context] 240/500 (1.00 pairs/sec, 230 new this run)
+  [no_context] 250/500 (0.98 pairs/sec, 240 new this run)
+  [no_context] 260/500 (0.98 pairs/sec, 250 new this run)
+  [no_context] 270/500 (0.98 pairs/sec, 260 new this run)
+  [no_context] 280/500 (0.98 pairs/sec, 270 new this run)
+  [no_context] 290/500 (0.96 pairs/sec, 280 new this run)
+  [no_context] 300/500 (0.96 pairs/sec, 290 new this run)
+  [no_context] 310/500 (0.96 pairs/sec, 300 new this run)
+  [no_context] 320/500 (0.96 pairs/sec, 310 new this run)
+  [no_context] 330/500 (0.96 pairs/sec, 320 new this run)
+  [no_context] 340/500 (0.96 pairs/sec, 330 new this run)
+  [no_context] 350/500 (0.96 pairs/sec, 340 new this run)
+  [no_context] 360/500 (0.96 pairs/sec, 350 new this run)
+  [no_context] 370/500 (0.96 pairs/sec, 360 new this run)
+  [no_context] 380/500 (0.96 pairs/sec, 370 new this run)
+  [no_context] 390/500 (0.96 pairs/sec, 380 new this run)
+  [no_context] 400/500 (0.96 pairs/sec, 390 new this run)
+  [no_context] 410/500 (0.97 pairs/sec, 400 new this run)
+  [no_context] 420/500 (0.97 pairs/sec, 410 new this run)
+  [no_context] 430/500 (0.97 pairs/sec, 420 new this run)
+  [no_context] 440/500 (0.97 pairs/sec, 430 new this run)
+  [no_context] 450/500 (0.97 pairs/sec, 440 new this run)
+  [no_context] 460/500 (0.98 pairs/sec, 450 new this run)
+  [no_context] 470/500 (0.96 pairs/sec, 460 new this run)
+  [no_context] 480/500 (0.97 pairs/sec, 470 new this run)
+  [no_context] 490/500 (0.97 pairs/sec, 480 new this run)
+  [no_context] 500/500 (0.97 pairs/sec, 490 new this run)
+Wrote /Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/llm_edit_type/runs/2026-08-08_n500_seed42/predictions/no_context.jsonl (500 rows)
+
+=== Classifying mode=with_context model=llama3.2:1b run_id=2026-08-08_n500_seed42 ===
+  [with_context] 10/500 (1023000.98 pairs/sec, 0 new this run)
+  [with_context] 20/500 (1.00 pairs/sec, 10 new this run)
+  [with_context] 30/500 (0.96 pairs/sec, 20 new this run)
+  [with_context] 40/500 (0.82 pairs/sec, 30 new this run)
+  [with_context] 50/500 (0.82 pairs/sec, 40 new this run)
+  [with_context] 60/500 (0.64 pairs/sec, 50 new this run)
+  [with_context] 70/500 (0.67 pairs/sec, 60 new this run)
+  [with_context] 80/500 (0.67 pairs/sec, 70 new this run)
+  [with_context] 90/500 (0.68 pairs/sec, 80 new this run)
+  [with_context] 100/500 (0.67 pairs/sec, 90 new this run)
+  [with_context] 110/500 (0.68 pairs/sec, 100 new this run)
+  [with_context] 120/500 (0.69 pairs/sec, 110 new this run)
+  [with_context] 130/500 (0.70 pairs/sec, 120 new this run)
+  [with_context] 140/500 (0.71 pairs/sec, 130 new this run)
+  [with_context] 150/500 (0.60 pairs/sec, 140 new this run)
+  [with_context] 160/500 (0.61 pairs/sec, 150 new this run)
+  [with_context] 170/500 (0.63 pairs/sec, 160 new this run)
+  [with_context] 180/500 (0.63 pairs/sec, 170 new this run)
+Traceback (most recent call last):
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/run_classify.py", line 95, in <module>
+    main()
+    ~~~~^^
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/run_classify.py", line 82, in main
+    run_classification(
+    ~~~~~~~~~~~~~~~~~~^
+        run_id=run_id,
+        ^^^^^^^^^^^^^^
+    ...<3 lines>...
+        limit=args.limit,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/classify.py", line 193, in run_classification
+    row = classify_fn(pair)
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/classify.py", line 171, in <lambda>
+    classify_fn = lambda p: classify_pair_with_context(p, model, host)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/classify.py", line 114, in classify_pair_with_context
+    parsed, raw = chat_json(prompt, model=model, host=host)
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/llm_client.py", line 88, in chat_json
+    raw = chat(prompt, model=model, host=host, temperature=temperature)
+  File "/Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/code/analysis/llm_edit_type/llm_client.py", line 49, in chat
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1325, in do_open
+    r = h.getresponse()
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+=== Classifying mode=with_context model=llama3.2:1b run_id=2026-08-08_n500_seed42 ===
+  [with_context] 10/500 (855980.41 pairs/sec, 0 new this run)
+  [with_context] 20/500 (476625.45 pairs/sec, 0 new this run)
+  [with_context] 30/500 (602053.21 pairs/sec, 0 new this run)
+  [with_context] 40/500 (716975.04 pairs/sec, 0 new this run)
+  [with_context] 50/500 (806596.92 pairs/sec, 0 new this run)
+  [with_context] 60/500 (6.55 pairs/sec, 1 new this run)
+  [with_context] 70/500 (7.64 pairs/sec, 1 new this run)
+  [with_context] 80/500 (8.73 pairs/sec, 1 new this run)
+  [with_context] 90/500 (9.82 pairs/sec, 1 new this run)
+  [with_context] 100/500 (10.91 pairs/sec, 1 new this run)
+  [with_context] 110/500 (12.00 pairs/sec, 1 new this run)
+  [with_context] 120/500 (13.09 pairs/sec, 1 new this run)
+  [with_context] 130/500 (14.18 pairs/sec, 1 new this run)
+  [with_context] 140/500 (15.28 pairs/sec, 1 new this run)
+  [with_context] 150/500 (15.11 pairs/sec, 2 new this run)
+  [with_context] 160/500 (16.12 pairs/sec, 2 new this run)
+  [with_context] 170/500 (17.13 pairs/sec, 2 new this run)
+  [with_context] 180/500 (18.14 pairs/sec, 2 new this run)
+  [with_context] 190/500 (13.56 pairs/sec, 7 new this run)
+  [with_context] 200/500 (8.66 pairs/sec, 17 new this run)
+  [with_context] 210/500 (6.60 pairs/sec, 27 new this run)
+  [with_context] 220/500 (5.43 pairs/sec, 37 new this run)
+  [with_context] 230/500 (4.58 pairs/sec, 47 new this run)
+  [with_context] 240/500 (3.98 pairs/sec, 57 new this run)
+  [with_context] 250/500 (3.61 pairs/sec, 67 new this run)
+  [with_context] 260/500 (3.36 pairs/sec, 77 new this run)
+  [with_context] 270/500 (3.14 pairs/sec, 87 new this run)
+  [with_context] 280/500 (2.95 pairs/sec, 97 new this run)
+  [with_context] 290/500 (2.82 pairs/sec, 107 new this run)
+  [with_context] 300/500 (2.70 pairs/sec, 117 new this run)
+  [with_context] 310/500 (2.54 pairs/sec, 127 new this run)
+  [with_context] 320/500 (2.44 pairs/sec, 137 new this run)
+  [with_context] 330/500 (2.35 pairs/sec, 147 new this run)
+  [with_context] 340/500 (2.27 pairs/sec, 157 new this run)
+  [with_context] 350/500 (2.21 pairs/sec, 167 new this run)
+  [with_context] 360/500 (2.12 pairs/sec, 177 new this run)
+  [with_context] 370/500 (2.07 pairs/sec, 187 new this run)
+  [with_context] 380/500 (2.01 pairs/sec, 197 new this run)
+  [with_context] 390/500 (1.97 pairs/sec, 207 new this run)
+  [with_context] 400/500 (1.94 pairs/sec, 217 new this run)
+  [with_context] 410/500 (1.90 pairs/sec, 227 new this run)
+  [with_context] 420/500 (1.86 pairs/sec, 237 new this run)
+  [with_context] 430/500 (1.83 pairs/sec, 247 new this run)
+  [with_context] 440/500 (1.81 pairs/sec, 257 new this run)
+  [with_context] 450/500 (1.78 pairs/sec, 267 new this run)
+  [with_context] 460/500 (1.75 pairs/sec, 277 new this run)
+  [with_context] 470/500 (1.73 pairs/sec, 287 new this run)
+  [with_context] 480/500 (1.70 pairs/sec, 297 new this run)
+  [with_context] 490/500 (1.68 pairs/sec, 307 new this run)
+  [with_context] 500/500 (1.38 pairs/sec, 317 new this run)
+Wrote /Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/llm_edit_type/runs/2026-08-08_n500_seed42/predictions/with_context.jsonl (500 rows)
+Wrote /Users/adil.shamim/Desktop/RESEARCH/wikihow-text-analysis/reports/llm_edit_type/runs/2026-08-08_n500_seed42/summaries/report.md
