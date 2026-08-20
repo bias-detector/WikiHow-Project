@@ -1,5 +1,13 @@
 .DS_Store
 .venv
 .env
-/data
+__pycache__/
+*.pyc
+.mplconfig/
 nltk_data/
+*.code-workspace
+
+# Large local artifacts (store on Drive / rebuild via pipeline)
+/data
+/data_backup.tar.gz
+/reports

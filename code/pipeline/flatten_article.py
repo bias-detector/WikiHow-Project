@@ -1,9 +1,11 @@
+import gzip
 import json
 import os
 
 # paths relative to this script
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INPUT_FILE = os.path.join(BASE_DIR, "data", "edit_history copy.jsonl")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+INPUT_FILE = os.path.join(BASE_DIR, "data", "edit_history copy.jsonl.gz")
+INPUT_FILE_FALLBACK = os.path.join(BASE_DIR, "data", "edit_history copy.jsonl")
 OUTPUT_FOLDER = os.path.join(BASE_DIR, "data", "flatten_article")
 
 
@@ -36,12 +38,19 @@ def save_article(article, output_folder):
     return True
 
 
+def _open_text(path):
+    """Open a plain or gzip-compressed text file for reading."""
+    if path.endswith(".gz"):
+        return gzip.open(path, "rt", encoding="utf-8")
+    return open(path, "r", encoding="utf-8")
+
+
 def process_jsonl(input_file, output_folder):
     """Read the JSONL file and dump each line as its own JSON file."""
     written = 0
     skipped = 0
 
-    with open(input_file, "r", encoding="utf-8") as f:
+    with _open_text(input_file) as f:
         for line_number, line in enumerate(f, start=1):
             line = line.strip()
             if line == "":
@@ -68,12 +77,13 @@ def process_jsonl(input_file, output_folder):
 
 
 def main():
-    if not os.path.isfile(INPUT_FILE):
-        print(f"Input file not found: {INPUT_FILE}")
+    input_file = INPUT_FILE if os.path.isfile(INPUT_FILE) else INPUT_FILE_FALLBACK
+    if not os.path.isfile(input_file):
+        print(f"Input file not found: {INPUT_FILE} (or {INPUT_FILE_FALLBACK})")
         return
 
     create_output_folder(OUTPUT_FOLDER)
-    process_jsonl(INPUT_FILE, OUTPUT_FOLDER)
+    process_jsonl(input_file, OUTPUT_FOLDER)
 
 
 if __name__ == "__main__":
